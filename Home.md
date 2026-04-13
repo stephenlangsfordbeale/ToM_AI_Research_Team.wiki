@@ -8,7 +8,7 @@ This aligns with criticism of AI ToM research ([Cuzzolin et al., 2020; Krasnytsk
 [Karpathy's](https://github.com/karpathy/autoresearch) 'autoresearch' is [used here as a research loop template](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Autoresearch-for-POMDPs#karpathys-autoresearch-is-used-here-as-a-research-loop-template-not-as-a-drop-in-pomdp-solver), not as a drop-in POMDP solver. Autoresearch (AR) could contribute to POMDP engineering loops via, for example, solver tuning, benchmarking, code optimization, compact policy search, and interpretability tooling. Constrained autonomous experimentation could be useful to the POMPDs field where repetitive, high-dimensional design choices are put under expensive evaluation ([Chades et al., 2021](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References)) especially in areas like robotics.
 
 **Adding context**
-Adding context or an 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References)) abandons the quest for 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. For example, deadlocks previously met with polite passivity were replaced with productive exploratory negotiation. The aim becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
+or an 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References)) abandons the quest for 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. For example, deadlocks previously met with polite passivity were replaced with productive exploratory negotiation. The aim becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
 **Method**
 Via prepare.py, train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. Data artifact choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
@@ -18,11 +18,18 @@ are promoted after successful three and five seed multicomparison tasks from bas
 
 **See also:**
 [Benchmark Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Benchmark-Metrics) | [Math and Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Math-and-Metrics) | [Method: Training](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Method:-Training) | [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md)
-F1 remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with OMX. Current research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
-Some seeds have shown degeneration at the 130,000 - 140,000 episode mark, possibly suffering from effects comparable to the 'cognitive load' observed by [Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Operationally, for small models with little compute and no cloud inference, this may be little more than a respawn timing issue.
+
+**F1**
+F1 remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). 
+
+https://github.com/Yeachan-Heo/oh-my-codex
+Current research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
+
+**Degeneration**
+at the 130,000 - 140,000 episode mark, possibly suffering from effects comparable to the 'cognitive load' observed by [Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Operationally, for small models with little compute and no cloud inference, this may be little more than a respawn timing issue.
 
 **Early analysis**
-The `800 -> 140k` trajectory appears a hybrid of: recurrent partial-observability learning, auxiliary opponent modeling, and policy hardening under shaped inductive bias.
+of the `800 -> 140k` trajectory shows it appears a hybrid of: recurrent partial-observability learning, auxiliary opponent modeling, and policy hardening under shaped inductive bias.
 At `800`: the model already has the full current form, but behavior is still relatively local and sharp.
 local `800` runs already beat baseline
 At `140k`: the same form becomes more internally consistent and more strongly shaped by its built-in priors.
@@ -30,11 +37,17 @@ At `140k`: the same form becomes more internally consistent and more strongly sh
 However, seeds become slower and somewhat more deadlock-prone. OMX Autoresearch techiques are proving effective in reducing trade-off in multiseed comparisons. We see predictable levelling of abilities across seeds as weak seeds improve and strong decline. However, weaknesses are reduced while ToM is still rising. Further study is required for newly trained v6 and v7 incumbents at `140k`.
 
 **Further Study**
-Separating belief learning from policy more cleanly, closer to [Believer](https://proceedings.mlr.press/v202/wang23p/wang23p.pdf) or [RPSP](https://arxiv.org/abs/1803.01489).
+directions include: 
+**Separating**
+belief learning from policy more cleanly, closer to [Believer](https://proceedings.mlr.press/v202/wang23p/wang23p.pdf) or [RPSP](https://arxiv.org/abs/1803.01489).
+**Moving**
 Moving from static partner type to dynamic latent intention.
+**Reduce**
 Reduce hand-coded logit shaping and test whether learned belief alone can support the switch.
+**Adding**
 Adding online inference of partner goal or mode, closer to [SOM](https://arxiv.org/abs/1802.09640).
-Testing generalization to unseen partner policies or held-out scenario compositions, via [ToMnet](https://arxiv.org/abs/1802.07740).
+**Generalisation**
+to unseen partner policies or held-out scenario compositions, via [ToMnet](https://arxiv.org/abs/1802.07740).
 
 # Appendix
 
