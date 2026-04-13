@@ -1,3 +1,5 @@
+# Belief state training with Autoresearch
+
 # Abstract
 
 Unlike chat interfaces, automated AI agents are arguably more clearly defined by their actions, environment, experience and relationships.
