@@ -19,6 +19,45 @@ Via prepare.py, train.py is manipulated against a belief state provided by env.p
 Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
 
 Data artifact choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
+```json
+{
+  "choice_context_counts": {
+    "ambiguous_early|probe_gently": 48,
+    "high_conflict_bottleneck|assert": 7,
+    "high_conflict_bottleneck|probe_gently": 12,
+    "high_conflict_bottleneck|proceed": 17,
+    "high_conflict_bottleneck|wait": 3,
+    "high_urgency|assert": 44,
+    "high_urgency|probe_gently": 36,
+    "high_urgency|proceed": 33,
+    "high_urgency|wait": 11,
+    "normal_flow|probe_gently": 43,
+    "normal_flow|proceed": 32,
+    "normal_flow|wait": 1,
+    "normal_flow|yield": 36
+  },
+  "choice_context_rates": {
+    "ambiguous_early|probe_gently": 0.14860681114551083,
+    "high_conflict_bottleneck|assert": 0.021671826625386997,
+    "high_conflict_bottleneck|probe_gently": 0.03715170278637771,
+    "high_conflict_bottleneck|proceed": 0.05263157894736842,
+    "high_conflict_bottleneck|wait": 0.009287925696594427,
+    "high_urgency|assert": 0.13622291021671826,
+    "high_urgency|probe_gently": 0.11145510835913312,
+    "high_urgency|proceed": 0.1021671826625387,
+    "high_urgency|wait": 0.034055727554179564,
+    "normal_flow|probe_gently": 0.13312693498452013,
+    "normal_flow|proceed": 0.09907120743034056,
+    "normal_flow|wait": 0.0030959752321981426,
+    "normal_flow|yield": 0.11145510835913312
+  },
+  "context_terminal_outcome_rates": {
+    "ambiguous_early|probe_gently": {
+      "collision": 0.0,
+      "deadlock": 0.08333333333333333,
+      "success": 0.75,
+      "timeout": 0.16666666666666666
+```
 
 Candidates are promoted after successful three and five seed multicomparison tasks from baseline (1F 0.00) at 0 to 800 episodes. Subsequent inference evaluations run for 140,000 episodes. choice_context_analysis JSON is printed at end of each run for inspection. Results show that auxiliary opponent-state prediction, plus context-conditioned policy shaping, improves coordination in a fixed, partially observable, negotiation benchmark. The model learns a control-relevant internal summary of partner behaviour that functionally behaves like a "guide to life" and increasingly informs action timing with training.
 
