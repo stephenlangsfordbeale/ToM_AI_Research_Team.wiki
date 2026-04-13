@@ -1,3 +1,15 @@
+# Abstract
+
+We tested regular F1 prediction/recall harmonising on a practical use-case 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive.
+
+Bayesian 'Theory of Mind' development policy seemed to create a persistent 'hard pocket' where urgency and efficiency pressure push the policy into bad tradeoffs.
+
+Adding a context layer abandons 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. Deadlocks previously met with polite passivity were replaced with productive exploratory negotiation.
+
+Typical F1 trade-offs reamin, and are curated by applying psychology theory in an Autoresearch-style loop with OMX.
+
+# Method
+
 ## Trained human-in-the-loop with OMX
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-interaction.png)
@@ -40,6 +52,8 @@
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/modal-log-pic-2.jpg)
 
+# Analysis (ongoing)
+
 **What Our Learning Trajectory Looks Like**
 
 `800 -> 140k` trajectory appears a hybrid of:
@@ -49,14 +63,16 @@
 3. policy hardening under shaped inductive bias.
 
 - `800`: the model already has the full current form, but behavior is still relatively local and sharp.
-- `140k`: the same form becomes more internally consistent and more strongly shaped by its built-in priors.
 - local `800` runs already beat baseline
+- `140k`: the same form becomes more internally consistent and more strongly shaped by its built-in priors.
 - `140k` improves `ToMCoordScore`, intention prediction, and switch accuracy
 - but becomes slower and somewhat more deadlock-prone
+– OMX Autoresearch techiques proving effective in reducing trade-off in multiseed comparisons
+– With predictable levelling of ability across seeds
 
 **Where This Suggests Going Next**
 
-To move closer to the stronger research line, the natural next steps are:
+The natural next steps are:
 
 - Separate belief learning from policy more cleanly, closer to [Believer](https://proceedings.mlr.press/v202/wang23p/wang23p.pdf) or [RPSP](https://arxiv.org/abs/1803.01489).
 - Move from static partner type to dynamic latent intention.
