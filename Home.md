@@ -12,9 +12,7 @@ In the current study, adding a context layer abandons the quest for 'Theory of M
 
 The aim becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
-Typical F1 trade-offs remain, and are curated by applying psychology theory in an Autoresearch-style loop with OMX.
-
-Current research questions include if latent partner modelling helps cooperation (Sultana et al., 2025), does context-sensitive shaping help make that cooperation more tactful, robust, and productive, and identifying where the system becomes too cautious or sticky from an overly-assertive start.
+F1 remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with OMX. Current research questions include if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start.
 
 # Method
 
