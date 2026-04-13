@@ -6,7 +6,7 @@ Automated AI agents are arguably more clearly defined by their actions, environm
 
 I tested regular F1 prediction/recall harmonising associated with 'Theory of Mind' (ToM) on a practical agentic use-case, an 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive. Applied Bayesian 'Theory of Mind' seemed to create a persistent 'hard pocket' where urgency and efficiency pressure push the policy into bad tradeoffs. 
 
-This aligns with studies criticising the pursuit of AI ToM (Cuzzolin et al., 2020; Krasnytskyi & Cuzzolin, 2025). Studies on partially observable markov decision processes (POMDPs) for AI suggest layering additional principles for effective use of policies towards partially observable states (Hoerger et al., 2022; Hoerger et al., 2023).
+This aligns with criticism of AI ToM research (Cuzzolin et al., 2020; Krasnytskyi & Cuzzolin, 2025). Studies on partially observable markov decision processes (POMDPs) for AI suggest layering additional principles for effective use of policies towards partially observable states (Hoerger et al., 2022; Hoerger et al., 2023).
 
 In the current study, adding a context layer abandons the quest for 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. For example, deadlocks previously met with polite passivity were replaced with productive exploratory negotiation.
 
