@@ -18,7 +18,7 @@ Via prepare.py, train.py is manipulated against a belief state provided by env.p
 
 Candidates are promoted after successful three and five seed multicomparison tasks from baseline (1F 0.00) at 0 to 800 episodes. Subsequent inference evaluations run for 140,000 episodes. choice_context_analysis JSON is printed at end of each run for inspection. Results show that auxiliary opponent-state prediction, plus context-conditioned policy shaping, improves coordination in a fixed, partially observable, negotiation benchmark. The model learns a control-relevant internal summary of partner behaviour that functionally behaves like a "guide to life" and increasingly informs action timing with training.
 
-See also: [_Benchmark Metrics_](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Benchmark-Metrics), [_Math and Metrics_](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Math-and-Metrics), [_Method: Training_](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Method:-Training), [_program.md_](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md)
+See also: [Benchmark Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Benchmark-Metrics) | [Math and Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Math-and-Metrics) | [Method: Training](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Method:-Training) | [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md)
 
 # Early conclusions
 
