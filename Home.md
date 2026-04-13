@@ -10,20 +10,11 @@ This aligns with criticism of AI ToM research (Cuzzolin et al., 2020; Krasnytsky
 
 In the current study, adding a context layer abandons the quest for 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. For example, deadlocks previously met with polite passivity were replaced with productive exploratory negotiation.
 
-The aim becomes how to effectively replicate application of ToM rather than reproduce the concept itself:
-
-- negotiated coordination under uncertainty
-- inferring another participant’s likely stance or posture
-- using that inference to reduce friction, delay, clash, and breakdown
-- supporting smoother coexistence in shared constrained environments
+The aim becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
 Typical F1 trade-offs remain, and are curated by applying psychology theory in an Autoresearch-style loop with OMX.
 
-Current research questions:
-
-- does latent partner modeling help cooperation (Sultana et al., 2025)
-- does context-sensitive shaping help make that cooperation more tactful and robust?
-- where does the system become too cautious or sticky?
+Current research questions include if latent partner modelling helps cooperation (Sultana et al., 2025), does context-sensitive shaping help make that cooperation more tactful, robust, and productive, and identifying where the system becomes too cautious or sticky from an overly-assertive start.
 
 # Method
 
