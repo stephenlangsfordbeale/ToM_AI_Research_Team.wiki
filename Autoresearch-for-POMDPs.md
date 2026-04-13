@@ -116,7 +116,7 @@ This directly supports Chades et al. (2021)'s call for more interpretable soluti
 
 ## 6. Build Interpretability Aids
 
-Applied domains may value explanation over pure performance. Configure the agent to generate artifacts after each run:
+Applied domains may value explanation over pure performance. So we configure the agent to generate artifacts after each run:
 
 - Policy graph simplifications.
 - Dominant alpha-vector regions.
