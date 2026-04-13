@@ -1,6 +1,6 @@
 This project sits near several adjacent lines of work, but its emphasis is narrower and more pragmatic. 
 
-Rather than making broad claims about artificial social intelligence, the study focuses on a fixed benchmark for context-sensitive coordination under partial observability. 
+Rather than making broad claims about artificial social intelligence, the current study focuses on a fixed benchmark for context-sensitive coordination under partial observability. 
 
 The key question is whether improved inference actually leads to better action.
 
