@@ -1,5 +1,3 @@
-# Bottleneck Negotiation Project Report
-
 ## Hypothesis
 
 A policy with an explicit Theory of Mind component should outperform a plain recurrent baseline on a frozen ambiguity-heavy coordination benchmark. The expected mechanism is not generic reward gain. It is belief-guided behavioural adaptation. In simple terms, the agent should infer what the other agent is likely to do, wait when evidence is weak, and commit when evidence becomes strong enough. This should improve action timing and coordination under uncertainty.
