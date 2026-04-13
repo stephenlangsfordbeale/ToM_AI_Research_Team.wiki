@@ -9,13 +9,12 @@ Hoerger, M., Kurniawati, H., Kroese, D., & Ye, N. (2022). Adaptive discretizatio
 
 Kurniawati, H. (2022). Partially observable markov decision processes and robotics. Annual review of control, robotics, and autonomous systems, 5(1), 253–277. 
 
-Lee, T., & Kim, Y. J. (2013). GPU-based motion planning under uncertainties using POMDP. 2013 IEEE international conference on robotics and automation. 
-https://ieeexplore.ieee.org/document/6631227
-
 Krasnytskyi, N., & Cuzzolin, F. (2025). Evaluating Machine Theory of Mind: A Critical Analysis of ToMnet-N. ToM4AI 2025, 4, 60. 
 https://www.academia.edu/download/123035967/Proceedings_of_1st_Workshop_on_Advancing_Artificia.pdf#page=63
 
 Lebiere, C., Pirolli, P., Johnson, M., Martin, M., & Morrison, D. (2025). Cognitive Models for Machine Theory of Mind. Topics in Cognitive Science, 17(2), 268–290. https://doi.org/https://doi.org/10.1111/tops.12773 
+
+Lee, T., & Kim, Y. J. (2013). GPU-based motion planning under uncertainties using POMDP. 2013 IEEE international conference on robotics and automation. https://ieeexplore.ieee.org/document/6631227
 
 Lee, T., & Kim, Y. J. (2013). GPU-based motion planning under uncertainties using POMDP. 2013 IEEE international conference on robotics and automation. https://ieeexplore.ieee.org/document/6631227
 
