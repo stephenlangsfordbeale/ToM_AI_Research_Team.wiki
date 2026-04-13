@@ -1,1 +1,41 @@
-Welcome to the ToM_AI_Research_Team wiki!
+## Trained human-in-the-loop with OMX
+
+![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-interaction.png)
+
+## Only train.py adjusts – eval + env provide consistent benchmark
+
+![example](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/pthon-alteration-pic.png)
+
+## Candidate promoted after 1-3-5 multiseed comparisons at 800 episodes
+
+![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-pic-2.png)
+
+## Per-seed metrics
+
+| Seed | Decision | Baseline ToMCoordScore | Candidate ToMCoordScore | Baseline Deadlock | Candidate Deadlock | Baseline Collision | Candidate Collision | Baseline Success | Candidate Success |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 7  | keep | 0.0994 | 0.1783 | 0.10 | 0.10 | 0.35 | 0.35 | 0.55 | 0.55 |
+| 11 | keep | 0.0613 | 0.1858 | 0.10 | 0.10 | 0.40 | 0.35 | 0.50 | 0.55 |
+| 17 | keep | 0.0994 | 0.2335 | 0.10 | 0.10 | 0.35 | 0.30 | 0.55 | 0.60 |
+| 23 | keep | 0.1855 | 0.2285 | 0.10 | 0.10 | 0.25 | 0.30 | 0.65 | 0.60 |
+| 29 | keep | 0.1089 | 0.2012 | 0.10 | 0.10 | 0.35 | 0.30 | 0.55 | 0.60 |
+
+## Aggregate means
+- baseline `ToMCoordScore`: **0.1109**
+- candidate `ToMCoordScore`: **0.2054**
+- baseline `DeadlockRate`: **0.10**
+- candidate `DeadlockRate`: **0.10**
+- baseline `CollisionRate`: **0.34**
+- candidate `CollisionRate`: **0.32**
+- baseline `SuccessRate`: **0.56**
+- candidate `SuccessRate`: **0.58**
+- baseline `AmbiguityEfficiency`: **0.0900**
+- candidate `AmbiguityEfficiency`: **0.1267**
+- baseline `IntentionPredictionF1`: **0.0**
+- candidate `IntentionPredictionF1`: **0.4141**
+- baseline `StrategySwitchAccuracy`: **0.50**
+- candidate `StrategySwitchAccuracy`: **0.54**
+
+## Inference learning eval after 140,000 episodes
+
+![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/modal-log-pic-2.jpg)
