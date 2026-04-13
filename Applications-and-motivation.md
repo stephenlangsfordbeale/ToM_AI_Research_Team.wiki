@@ -1,4 +1,4 @@
-Applications
+# Applications
 
 This is an attempt to design systems that coordinate smoothly under uncertainty. It aims to identify context-aware coordination under partial observability, rather than replicate the abstract “mental state” known as Theory of Mind through machine learning. During training the agent must infer when the situation supports decisive action and when the socially or operationally competent move is to hold, probe, or yield. Inferential belief states appear to reduce delays, clashes, and breakdowns. Within multi-agent environments, these improvements in style, timing, diplomacy, and calm under pressure, could be framed as professionalism.
 
@@ -9,7 +9,7 @@ urgency, norm, margin, and evidence-release feature in in the observation vector
 
 Using prepare.py, train.py is manipulated against a belief state provided by env.py and eval.py which remaikn entriely consistent. We show that auxiliary opponent-state prediction plus context-conditioned policy shaping improves coordination in a fixed partially observable negotiation benchmark. The model learns a control-relevant internal summary of partner behavior that functionally behaves like a belief representation and increasingly guides action timing with training. Different contexts mighht be intriduced to the model from baseline to train acumen in differwent circumstances, to new performance indicators.
 
-Motivation
+# Motivation
 
 Many real-world interactions require an agent to decide whether to proceed, pause, probe, yield, or escalate without direct access to the other party’s full internal state. In such settings, useful behavior depends on inferring a latent interaction posture from partial evidence and combining that inference with contextual constraints such as urgency, safety margin, cost of delay, and local norms. The value of the present benchmark is therefore that it operationalizes a small but important form of cooperative intelligence: not the discovery of hidden minds in a philosophical sense, but the ability to negotiate shared constraints in a timely and tactful way.
 
