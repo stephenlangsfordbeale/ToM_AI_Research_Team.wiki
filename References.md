@@ -16,7 +16,7 @@ Lebiere, C., Pirolli, P., Johnson, M., Martin, M., & Morrison, D. (2025). Cognit
 
 Lee, T., & Kim, Y. J. (2013). GPU-based motion planning under uncertainties using POMDP. 2013 IEEE international conference on robotics and automation. https://ieeexplore.ieee.org/document/6631227
 
-Hoerger, M., Kurniawati, H., Kroese, D., & Ye, N. (2022). Adaptive discretization using voronoi trees for continuous-action pomdps. International Workshop on the Algorithmic Foundations of Robotics, https://link.springer.com/chapter/10.1007/978-3-031-21090-7_11
+Rabinowitz, N., Perbet, F., Song, F., Zhang, C., Eslami, S. A., & Botvinick, M. (2018). Machine theory of mind. International conference on machine learning. https://proceedings.mlr.press/v80/rabinowitz18a.html
 
 Shapira, N., Wendler, C., Yen, A., Sarti, G., Pal, K., Floody, O., Belfki, A., Loftus, A. R., Jannali, A. R., Prakash, N., Cui, J., Rogers, G., Brinkmann, J., Rager, C., Zur, A., Ripa, M. U., Sankaranarayanan, A., Atkinson, D., Gandikota, R.,…Bau, D. (2026). Agents of Chaos. https://arxiv.org/abs/2602.20021
 
@@ -25,6 +25,3 @@ https://link.springer.com/chapter/10.1007/978-3-642-27645-3_12
 
 Sultana, M., Yorke-Smith, N., Wang, K., Manchingal, S. K., Mubashar, M., & Cuzzolin, F. (2025). Epistemic wrapping for uncertainty quantification. arXiv preprint arXiv:2505.02277. 
 https://arxiv.org/abs/2505.02277
-
-
-
