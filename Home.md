@@ -33,6 +33,9 @@ choice_context_analysis JSON is printed following each run for inspection. Train
 **F1**
 remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by pragmatic application of psychology theory to data artifacts in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). Hypothetical competence increases undergo compliance according to strict, consistent benachmarks before adjustments are selected for promotion.
 
+**`ToMCoordScore`** 
+is a relatable metric for an applied, contextualised 'theory of mind' combines success, coordination efficiency, intention prediction, switch accuracy, ambiguity efficiency, collision rate, deadlock rate, and delay.
+
 **Candidates**
 are promoted after successful three and five seed multicomparison tasks from baseline (1F 0.00) at 0 to 800 episodes. Subsequent inference evaluations run for 140,000 episodes. choice_context_analysis JSON is printed at end of each run for inspection. Results show that auxiliary opponent-state prediction, plus context-conditioned policy shaping, improves coordination in a fixed, partially observable, negotiation benchmark. The model learns a control-relevant internal summary of partner behaviour that functionally behaves like a "guide to life" and increasingly informs action timing with training.
 
