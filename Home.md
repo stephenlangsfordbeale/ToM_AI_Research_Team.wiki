@@ -2,11 +2,11 @@
 
 Unlike chat interfaces, automated AI agents are arguably more clearly defined by their actions, environment, experience and relationships.
 
-We tested regular F1 prediction/recall harmonising associated with 'Theory of Mind' (ToM) on a practical agentic use-case, an 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive.
+We tested regular F1 prediction/recall harmonising associated with 'Theory of Mind' (ToM) on a practical agentic use-case, an 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive. Applied Bayesian 'Theory of Mind' seemed to create a persistent 'hard pocket' where urgency and efficiency pressure push the policy into bad tradeoffs. 
 
-Bayesian 'Theory of Mind' development policy seemed to create a persistent 'hard pocket' where urgency and efficiency pressure push the policy into bad tradeoffs.
+This aligns with studies criticising the pursuit of AI ToM (Cuzzolin et al., 2020; Krasnytskyi & Cuzzolin, 2025). Experiments using partially observable markov decision processes (POMDPs) for AI suggest using additional principles for effective use of partially observable policies (Hoerger et al., 2022; Hoerger et al., 2023).
 
-Adding a context layer abandons the quest for 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. Deadlocks previously met with polite passivity were replaced with productive exploratory negotiation.
+Adding a context layer abandons the quest for 'Theory of Mind' but led immediately to more sophisticated, cooperative, successful behaviours. Deadlocks previously met with polite passivity were replaced with productive exploratory negotiation.
 
 Typical F1 trade-offs remain, and are curated by applying psychology theory in an Autoresearch-style loop with OMX.
 
@@ -19,7 +19,7 @@ The current study hopes to replicate human application of ToM rather than the co
 
 Current research questions:
 
-- does latent partner modeling help cooperation?
+- does latent partner modeling help cooperation (Sultana et al., 2025)
 - does context-sensitive shaping help make that cooperation more tactful and robust?
 - where does the system become too cautious or sticky?
 
