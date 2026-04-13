@@ -6,7 +6,7 @@ A policy with an explicit Theory of Mind component should outperform a plain rec
 
 The project used a fixed Variant 1 benchmark: Ambiguous Bottleneck Negotiation. Two agents interact in a shared bottleneck under partial observability and hidden partner style. The environment, evaluation logic, scenario families, context tags, and action semantics were held fixed during quality passes.
 
-The main development line used an auxhead-lite architecture. This added a partner next-action prediction head as an auxiliary training signal but did not feed that head directly into the policy output. The benchmark selection metric was `ToMCoordScore`, which combines success, coordination efficiency, intention prediction, switch accuracy, ambiguity efficiency, collision rate, deadlock rate, and delay.
+The main development line used an architecture termed 'auxhead-lite' for provenance. This added a partner next-action prediction head as an auxiliary training signal but did not feed that head directly into the policy output. The benchmark selection metric was `ToMCoordScore`, which combines success, coordination efficiency, intention prediction, switch accuracy, ambiguity efficiency, collision rate, deadlock rate, and delay.
 
 Three model regimes were compared. First, the older `800`-episode auxhead-lite incumbents. Second, long warm-start continuations to about `130k` total episodes on seeds 7 and 11. Third, a further extension to about `140k` total episodes on the same seeds. Long runs were executed through a Modal continuation pipeline with resumable checkpoints and progress tracking.
 
