@@ -1,8 +1,6 @@
 # Applications
 
-This is an attempt to design systems that coordinate smoothly under uncertainty. 
-
-The current study aims to identify context-aware coordination under partial observability, rather than replicate the abstract “mental state” known as Theory of Mind through machine learning. During training the agent must infer when the situation supports decisive action and when the socially or operationally competent move is to hold, probe, or yield. Inferential belief states appear to reduce delays, clashes, and breakdowns. Within multi-agent environments, these improvements in style, timing, diplomacy, and calm under pressure, could be framed as professionalism.
+This is an attempt to design systems that coordinate smoothly under uncertainty. Rather than replicate the abstract psychological concept known as Theory of Mind through machine learning, the current study aims to identify context-aware coordination under partial observability. During training the agent must infer when the situation supports decisive action, and when the socially or operationally competent move is to hold, probe, or yield. Inferential belief states appear to reduce delays, clashes, and breakdowns. Within multi-agent environments, these improvements in style, timing, diplomacy, and calm under pressure, could be framed as professionalism.
 
 Partially Observable Markov Decision Processes (POMDPs) are specialized mathematical frameworks used to guide sequential decision-making when the state of a system is not perfectly known. POMDPs account for state uncertainty by incorporating observation functions and belief states to manage systems under imperfect information. Solving a POMDPs using belief states means finding a function that maps a specific belief state to a specific action. While promising, POMDPs are cumbersome and prone to over-pruning.
 
