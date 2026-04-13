@@ -31,11 +31,11 @@ F1 remains a component of the 'ToMscore' as do the learning issues associated wi
 Current research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
 
 **Degeneration**
-was seen at the 130,000 - 140,000 episode mark, with seeds possibly suffering from effects comparable to the 'cognitive load' observed by [Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Operationally, for small models with little compute and no cloud inference, this may be little more than a respawn timing issue.
+has been seen at the 130,000 - 140,000 episode mark, with some seeds possibly suffering from effects comparable to the 'cognitive load' observed by [Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Operationally, for small models with little compute and no cloud inference, this may be little more than a respawn timing issue.
 
 **Early analysis**
 of the `800 -> 140k` trajectory shows it appears a hybrid of: recurrent partial-observability learning, auxiliary opponent modeling, and policy hardening under shaped inductive bias.
-At `800`: the model already has the full current form, but behavior is still relatively local and sharp.
+At `800`: the model already has the full current form, but behaviour is still relatively local and sharp.
 local `800` runs already beat baseline
 At `140k`: the same form becomes more internally consistent and more strongly shaped by its built-in priors.
 `140k` improves `ToMCoordScore`, intention prediction, and switch accuracy. 
