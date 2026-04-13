@@ -16,13 +16,19 @@ or an 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/ste
 **The aim**
 becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
-**F1**
-remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). 
+**See also:**
+[Benchmark Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Benchmark-Metrics) | [Math and Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Math-and-Metrics) | [Method: Training](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Method:-Training) | [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md) 
 
 ### **Method:**
 
 **Via prepare.py**
-Via prepare.py, train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. Data artifact choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
+Via prepare.py, train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
+
+**Data artifact** 
+choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
+
+**F1**
+remains a component of a new combined 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex).
 
 **Candidates**
 are promoted after successful three and five seed multicomparison tasks from baseline (1F 0.00) at 0 to 800 episodes. Subsequent inference evaluations run for 140,000 episodes. choice_context_analysis JSON is printed at end of each run for inspection. Results show that auxiliary opponent-state prediction, plus context-conditioned policy shaping, improves coordination in a fixed, partially observable, negotiation benchmark. The model learns a control-relevant internal summary of partner behaviour that functionally behaves like a "guide to life" and increasingly informs action timing with training.
