@@ -33,13 +33,13 @@ That maps well onto the bottlenecks noted by Chades et al. (2021).
 - Belief space is continuous.
 - Exact dynamic programming does not scale.
 
-Studies show that exact, approximate, and heuristic solvers all matter, but applied users often care about interpretation and explanation in addition to raw performance.
+Studies show that exact, approximate, and heuristic solvers all matter, but applied users often care about interpretation and explanation in addition to raw performance (Chades et al., 2021).
 
-# Application of Autoresearch for POMDPS
+# Addressing POMDPS problems with Autoresearch
 
 ## 1. Optimization of POMDP-Adjacent Code
 
-Autoresearch "single editable file + fixed evaluation budget" pattern used for:
+AR's "single editable file + fixed evaluation budget" pattern is used for:
 
 - Belief update kernels.
 - Backup operators.
@@ -48,11 +48,11 @@ Autoresearch "single editable file + fixed evaluation budget" pattern used for:
 - Policy graph post-processing.
 - Factored and MOMDP data structures.
 
-The study frames solving POMDPs as computationally formidable. Approximate methods dominate because enumerating all reachable beliefs is infeasible. A loop that proposes code changes and benchmarks them under fixed seeds and fixed wall-clock budgets is well matched to this setting.
+Chades et al. (2021) frames solving POMDPs as computationally formidable. Approximate methods dominate because enumerating all reachable beliefs is infeasible. A loop that proposes code changes and benchmarks them under fixed seeds and fixed wall-clock budgets is well matched to this setting.
 
-## 2. Tune Approximate Solvers
+## 2. Tuning Approximate Solvers
 
-The study discusses grid methods, point-based methods, Perseus, Symbolic Perseus, and APPL/SARSOP. Point-based methods help because they optimize over reachable belief points instead of wasting effort on beliefs policy execution never visits.
+Chades et al. (2021) discusses grid methods, point-based methods, Perseus, Symbolic Perseus, and APPL/SARSOP. Point-based methods help because they optimize over reachable belief points instead of wasting effort on beliefs policy execution never visits.
 
 An autoresearch loop can search over:
 
@@ -67,7 +67,7 @@ This is especially natural for SARSOP and Perseus style workflows.
 
 ## 3. Compare Solver Settings Fairly
 
-Autoresearch relies on a fixed time budget and one metric so experiments are directly comparable. For POMDPs, use a harness that fixes:
+Autoresearch relies on a fixed time budget and one metric so experiments are directly comparable. For a POMDPs effect, we use a harness that standardises:
 
 - Problem instance.
 - Initial belief b0.
@@ -76,7 +76,7 @@ Autoresearch relies on a fixed time budget and one metric so experiments are dir
 - Output format.
 - Evaluation rollouts.
 
-Then compare settings by:
+Then we compare settings by:
 
 - Expected discounted return from simulation.
 - Regret against a trusted baseline on small instances.
@@ -85,11 +85,11 @@ Then compare settings by:
 - Memory footprint.
 - Solve time.
 
-This directly addresses the paper's concern that solutions should be usable and understandable, not just mathematically optimal.
+This directly addresses Chades et al. (2021)'s concern that solutions should be usable and understandable, not just mathematically optimal.
 
 ## 4. Automate Benchmarking
 
-The paper lists multiple solver families and file formats and stresses that guidance remains scarce.
+Chades et al. (2021) lists multiple solver families and file formats and stresses that guidance remains scarce.
 
 An autoresearch-style agent can automate a benchmark matrix across:
 
@@ -102,7 +102,7 @@ A useful benchmark table should report return, runtime, alpha-vector count, and 
 
 ## 5. Search for Compact Policy Representations
 
-The study says POMDP solutions are often hard to visualize and interpret. Policy graphs can reach thousands of nodes, and alpha-vector count is a practical indicator of interpretability difficulty. It also shows some policies can be simplified into compact, human-readable rules.
+Chades et al. (2021) states POMDP solutions are often hard to visualize and interpret. Policy graphs can reach thousands of nodes, and alpha-vector count is a practical indicator of interpretability difficulty. It also shows some policies can be simplified into compact, human-readable rules.
 
 An autonomous loop can optimize not only return, but also:
 
@@ -112,7 +112,7 @@ An autonomous loop can optimize not only return, but also:
 - Sparse threshold rules over belief summaries.
 - Stability of explanations across nearby beliefs.
 
-This directly supports the paper's call for more interpretable solutions.
+This directly supports Chades et al. (2021)'s call for more interpretable solutions.
 
 ## 6. Build Interpretability Aids
 
@@ -139,7 +139,7 @@ score = return - lambda1 * runtime - lambda2 * alpha_count - lambda3 * policy_gr
 
 This preserves the core autoresearch spirit: constrained edits, repeatable scoring, and overnight iteration.
 
-## Caveats
+## Remember
 
-- Karpathy's repo is centered on small-scale LLM training, so for POMDP work you borrow methodology, not the exact software stack.
-- If you optimize only for reward, interpretability can regress. Retain a multi-objective from day one: performance, compute, and explanation quality.
+- Karpathy's repo is centered on small-scale LLM training, so for POMDP work we borrow methodology, not the exact software stack.
+- Retaining a multi-objective from day one – performance, compute, and explanation quality – allows for meaningful experimental study. If optimising only for reward, interpretability can regress. 
