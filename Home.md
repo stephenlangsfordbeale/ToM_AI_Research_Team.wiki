@@ -13,6 +13,9 @@ studies on partially observable markov decision processes (POMDPs) for AI sugges
 **Adding context**
 or an 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References)) abandons the quest for 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. For example, deadlocks previously met with polite passivity were replaced with productive exploratory negotiation. The aim becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
+**F1**
+remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). 
+
 ### **Method:**
 
 **Via prepare.py**
