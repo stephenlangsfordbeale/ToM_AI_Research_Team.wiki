@@ -76,7 +76,11 @@ to unseen partner policies or held-out scenario compositions, via [ToMnet](https
 
 # Appendix
 
-## Trained human-in-the-loop with OMX
+## Technology Used
+
+Python, PyTorch, NumPy, FastAPI, Uvicorn, Modal, CSV/JSON artifact logging, resumable checkpointing, and notebook-based result inspection. The project used a fixed benchmark environment and fixed evaluation code. Long-run reporting was consolidated into in-project report packs with SVG charts and Markdown summaries.
+
+### Trained human-in-the-loop with OMX
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-interaction.png)
 
@@ -84,11 +88,11 @@ to unseen partner policies or held-out scenario compositions, via [ToMnet](https
 
 ![example](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/pthon-alteration-pic.png)
 
-## Candidate promoted after 1-3-5 multiseed comparisons at 800 episodes
+### Candidate promoted after 1-3-5 multiseed comparisons at 800 episodes
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-pic-2.png)
 
-## Per-seed metrics
+### Per-seed metrics
 
 | Seed | Decision | Baseline ToMCoordScore | Candidate ToMCoordScore | Baseline Deadlock | Candidate Deadlock | Baseline Collision | Candidate Collision | Baseline Success | Candidate Success |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -98,7 +102,7 @@ to unseen partner policies or held-out scenario compositions, via [ToMnet](https
 | 23 | keep | 0.1855 | 0.2285 | 0.10 | 0.10 | 0.25 | 0.30 | 0.65 | 0.60 |
 | 29 | keep | 0.1089 | 0.2012 | 0.10 | 0.10 | 0.35 | 0.30 | 0.55 | 0.60 |
 
-## Aggregate means
+### Aggregate means
 - baseline `ToMCoordScore`: **0.1109**
 - candidate `ToMCoordScore`: **0.2054**
 - baseline `DeadlockRate`: **0.10**
