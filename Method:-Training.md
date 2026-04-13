@@ -1,5 +1,3 @@
-# Inferential Training Method
-
 ## Scope
 
 This document summarizes the current working benchmark method encoded in the repo overlay and policy YAMLs. The benchmark repo remains the source of truth for benchmark semantics, metric definitions, and scientific results. The active mode is train.py-only local quality work against frozen Variant 1. Reusable gate policy is the authoritative measurement workflow; branch-specific study or incumbent-note conventions are optional supporting evidence.
