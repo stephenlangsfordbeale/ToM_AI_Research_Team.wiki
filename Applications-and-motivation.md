@@ -7,7 +7,9 @@ Partially Observable Markov Decision Processes (POMDPs) are specialized mathemat
 Here we borrow from Karpathy's autoresearch to create a lightweight recurrent opponent-modeling policy for a partially observable coordination task. Auxiliary partner-state prediction and hand-engineered context-conditioned action priors simulate an operating culture:
 urgency, norm, margin, and evidence-release feature in in the observation vector. Opponents though are selected for unpredictability. F1 harmonising is a condition of the benchmark 'ToMscore' judging success in that environment. 
 
-Using prepare.py, train.py is manipulated against a belief state provided by env.py and eval.py which must remain entriely consistent. We show that auxiliary opponent-state prediction plus context-conditioned policy shaping improves coordination in a fixed partially observable negotiation benchmark. The model learns a control-relevant internal summary of partner behavior that functionally behaves like a belief representation and increasingly guides action timing with training. Different contexts mighht be intriduced to the model from baseline to train acumen in differwent circumstances, to new performance indicators.
+Using prepare.py, train.py is manipulated from baseline against a belief state provided by env.py and eval.py which must remain entriely consistent. Candidates are promoted to a more complicated challenge after successful three and five seed multicomparison tasks. We show that auxiliary opponent-state prediction plus context-conditioned policy shaping improves coordination in a fixed partially observable negotiation benchmark. The model learns a control-relevant internal summary of partner behavior that functionally behaves like a belief representation and increasingly guides action timing with training. Different contexts mighht be introduced to the model from baseline to train acumen in differwent circumstances, to new performance indicators.
+
+The model is not a POMDP nor a free-forming Bayesian neual net. It does have specifiers, provided and shaped by its environment, experiences and relationships.
 
 # Motivation
 
