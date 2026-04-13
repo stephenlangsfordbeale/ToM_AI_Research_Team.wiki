@@ -1,4 +1,4 @@
-# Theory of Mind Bottleneck Negotiation Project Report
+# Bottleneck Negotiation Project Report
 
 ## Hypothesis
 
