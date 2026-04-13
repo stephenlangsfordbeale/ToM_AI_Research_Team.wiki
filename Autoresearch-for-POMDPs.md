@@ -5,7 +5,7 @@ DOI: 10.1111/2041-210X.13692.
 
 ## Karpathy's autoresearch is used here as a research loop template, not as a drop-in POMDP solver.
 
-Autoresearch is a strong fit for POMDP engineering loops: solver tuning, benchmarking, code optimization, compact policy search, and interpretability tooling. The primer highlights repetitive, high-dimensional design choices under expensive evaluation, where constrained autonomous experimentation is useful.
+Autoresearch (AR) is a strong fit for POMDP engineering loops: solver tuning, benchmarking, code optimization, compact policy search, and interpretability tooling. The primer highlights repetitive, high-dimensional design choices under expensive evaluation, where constrained autonomous experimentation is useful.
 
 ## AR's core pattern is:
 
@@ -24,7 +24,7 @@ Autoresearch is a strong fit for POMDP engineering loops: solver tuning, benchma
 
 That maps well onto the bottlenecks noted by Chades et al. (2021).
 
-## POMDPs are hard because:
+## POMDPs "are hard" because:
 
 - Partial observability forces reasoning over belief states.
 - Full history is too large to store explicitly.
@@ -140,4 +140,4 @@ This preserves the core autoresearch spirit: constrained edits, repeatable scori
 ## Caveats
 
 - Karpathy's repo is centered on small-scale LLM training, so for POMDP work you borrow methodology, not the exact software stack.
-- If you optimize only for reward, interpretability can regress. Keep the objective multi-objective from day one: performance, compute, and explanation quality.
+- If you optimize only for reward, interpretability can regress. Retain a multi-objective from day one: performance, compute, and explanation quality.
