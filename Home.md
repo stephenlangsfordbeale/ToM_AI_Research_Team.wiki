@@ -1,5 +1,7 @@
 # Belief state training with Autoresearch
-**Abstract:**
+### **Abstract:**
+
+**Automated**
 Automated AI agents are more clearly defined by their actions, environment, experience and relationships than 'artifical intelligence' taken as a whole. Agentic AI development may therefore benefit from acknowledging contextualised, enactive, 'bio-psycho-socio-cultural' models of cognition. I tested regular F1 prediction/recall harmonics associated with AI 'Theory of Mind' (ToM) on a practical agentic use-case, an 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive. Under operational pressure, applied Bayesian 'Theory of Mind' seemed to create a persistent 'hard pocket' where urgency and efficiency push the policy into stingy, rergrettable tradeoffs. This aligns with criticism of AI ToM research ([Cuzzolin et al., 2020; Krasnytskyi & Cuzzolin, 2025](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References)). 
 
 **POMDPs** 
@@ -11,7 +13,9 @@ studies on partially observable markov decision processes (POMDPs) for AI sugges
 **Adding context**
 or an 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References)) abandons the quest for 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. For example, deadlocks previously met with polite passivity were replaced with productive exploratory negotiation. The aim becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
-**Method:**
+### **Method:**
+
+**Via prepare.py**
 Via prepare.py, train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. Data artifact choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
 
 **Candidates**
@@ -23,7 +27,7 @@ are promoted after successful three and five seed multicomparison tasks from bas
 **F1**
 F1 remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). 
 
-https://github.com/Yeachan-Heo/oh-my-codex
+**Current**
 Current research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
 
 **Degeneration**
