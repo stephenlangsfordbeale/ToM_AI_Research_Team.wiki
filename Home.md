@@ -12,64 +12,47 @@ This aligns with criticism of AI ToM research ([Cuzzolin et al., 2020; Krasnytsk
 
 In the current study, adding a context or 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References)) abandons the quest for 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. For example, deadlocks previously met with polite passivity were replaced with productive exploratory negotiation. The aim becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
-# Code
+# Method
 
 Via prepare.py, train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. 
 
 Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
 
 Data artifact choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
-```json
-{
-  "choice_context_counts": {
-    "ambiguous_early|probe_gently": 48,
-    "high_conflict_bottleneck|assert": 7,
-    "high_conflict_bottleneck|probe_gently": 12,
-    "high_conflict_bottleneck|proceed": 17,
-    "high_conflict_bottleneck|wait": 3,
-    "high_urgency|assert": 44,
-    "high_urgency|probe_gently": 36,
-    "high_urgency|proceed": 33,
-    "high_urgency|wait": 11,
-    "normal_flow|probe_gently": 43,
-    "normal_flow|proceed": 32,
-    "normal_flow|wait": 1,
-    "normal_flow|yield": 36
-  },
-  "choice_context_rates": {
-    "ambiguous_early|probe_gently": 0.14860681114551083,
-    "high_conflict_bottleneck|assert": 0.021671826625386997,
-    "high_conflict_bottleneck|probe_gently": 0.03715170278637771,
-    "high_conflict_bottleneck|proceed": 0.05263157894736842,
-    "high_conflict_bottleneck|wait": 0.009287925696594427,
-    "high_urgency|assert": 0.13622291021671826,
-    "high_urgency|probe_gently": 0.11145510835913312,
-    "high_urgency|proceed": 0.1021671826625387,
-    "high_urgency|wait": 0.034055727554179564,
-    "normal_flow|probe_gently": 0.13312693498452013,
-    "normal_flow|proceed": 0.09907120743034056,
-    "normal_flow|wait": 0.0030959752321981426,
-    "normal_flow|yield": 0.11145510835913312
-  },
-  "context_terminal_outcome_rates": {
-    "ambiguous_early|probe_gently": {
-      "collision": 0.0,
-      "deadlock": 0.08333333333333333,
-      "success": 0.75,
-      "timeout": 0.16666666666666666
-```
 
 Candidates are promoted after successful three and five seed multicomparison tasks from baseline (1F 0.00) at 0 to 800 episodes. Subsequent inference evaluations run for 140,000 episodes. choice_context_analysis JSON is printed at end of each run for inspection. Results show that auxiliary opponent-state prediction, plus context-conditioned policy shaping, improves coordination in a fixed, partially observable, negotiation benchmark. The model learns a control-relevant internal summary of partner behaviour that functionally behaves like a "guide to life" and increasingly informs action timing with training.
 
 See also: [Benchmark Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Benchmark-Metrics) | [Math and Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Math-and-Metrics) | [Method: Training](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Method:-Training) | [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md)
 
-# Early conclusions
+# Early analysis
 
-F1 remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with OMX. Current research questions include if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
+F1 remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with OMX. Current research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
 
 Some seeds have shown degeneration at the 130,000 - 140,000 episode mark, possibly suffering from effects comparable to the 'cognitive load' observed by [Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Operationally, for small models with little compute and no cloud inference, this may be little more than a respawn timing issue.
 
-# Method
+# Analysis (ongoing)
+
+**Machine Learning Trajectory**
+
+The `800 -> 140k` trajectory appears a hybrid of: recurrent partial-observability learning, auxiliary opponent modeling, and policy hardening under shaped inductive bias.
+At `800`: the model already has the full current form, but behavior is still relatively local and sharp.
+local `800` runs already beat baseline
+At `140k`: the same form becomes more internally consistent and more strongly shaped by its built-in priors.
+`140k` improves `ToMCoordScore`, intention prediction, and switch accuracy. 
+
+However, seeds become slower and somewhat more deadlock-prone. OMX Autoresearch techiques are proving effective in reducing trade-off in multiseed comparisons. We see predictable levelling of abilities across seeds as weak seeds improve and strong decline. However, weaknesses are reduced while ToM is still rising. Further study is required for newly trained v6 and v7 incumbents at `140k`.
+
+
+**Further Study**
+Separating belief learning from policy more cleanly, closer to [Believer](https://proceedings.mlr.press/v202/wang23p/wang23p.pdf) or [RPSP](https://arxiv.org/abs/1803.01489).
+Moving from static partner type to dynamic latent intention.
+Reduce hand-coded logit shaping and test whether learned belief alone can support the switch.
+Adding online inference of partner goal or mode, closer to [SOM](https://arxiv.org/abs/1802.09640).
+Testing generalization to unseen partner policies or held-out scenario compositions, via [ToMnet](https://arxiv.org/abs/1802.07740).
+
+
+
+# Appendix
 
 ## Trained human-in-the-loop with OMX
 
@@ -112,29 +95,3 @@ Some seeds have shown degeneration at the 130,000 - 140,000 episode mark, possib
 ## Inference learning improvements after 140,000 episodes
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/modal-log-pic-2.jpg)
-
-# Analysis (ongoing)
-
-**Machine Learning Trajectory**
-
-`800 -> 140k` trajectory appears a hybrid of:
-
-1. recurrent partial-observability learning,
-2. auxiliary opponent modeling,
-3. policy hardening under shaped inductive bias.
-
-- `800`: the model already has the full current form, but behavior is still relatively local and sharp.
-- local `800` runs already beat baseline
-- `140k`: the same form becomes more internally consistent and more strongly shaped by its built-in priors.
-- `140k` improves `ToMCoordScore`, intention prediction, and switch accuracy
-- but becomes slower and somewhat more deadlock-prone
-– OMX Autoresearch techiques proving effective in reducing trade-off in multiseed comparisons
-– predictable levelling of abilities across seeds as weak seeds improve and strong decline
-
-**Further Study**
-
-- Separate belief learning from policy more cleanly, closer to [Believer](https://proceedings.mlr.press/v202/wang23p/wang23p.pdf) or [RPSP](https://arxiv.org/abs/1803.01489).
-- Move from static partner type to dynamic latent intention.
-- Reduce hand-coded logit shaping and test whether learned belief alone can support the switch.
-- Add online inference of partner goal or mode, closer to [SOM](https://arxiv.org/abs/1802.09640).
-- Test generalization to unseen partner policies or held-out scenario compositions, via [ToMnet](https://arxiv.org/abs/1802.07740).
