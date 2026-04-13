@@ -2,7 +2,7 @@
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-interaction.png)
 
-## Only train.py adjusts – eval + env provide consistent benchmark
+## Autoresearch loop: train.py adjusts: eval.py env.py prepare.py and program.md stay consistent
 
 ![example](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/pthon-alteration-pic.png)
 
