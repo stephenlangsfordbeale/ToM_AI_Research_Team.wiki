@@ -19,6 +19,12 @@ or an 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/ste
 **The aim**
 becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
+Distinctly, the latent is a static partner type defined by a context which is mostly **explicitly observed**, not inferred: urgency, norm, margin, and evidence-release are in the observation vector. 
+
+The agent solution is best described as a recurrent state estimator or context-sensitive logit-shaping controller than a dynamic belief set for long-term short-horizon intention.
+
+Nonetheless results so far echo existing research into AI ToM including rising levels of co-operative strategies [Sultana et al., 2025](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). While models have been seen to display innovative solutions by using a combination of existing characteristics to imitate behaviours seemingly beyond their scope, they sometimes appear ignorant of exisiting resources.
+
 **See also:**
 [Applications and Motivation](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Applications-and-motivation) | [Autoresearch for POMDPs](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Autoresearch-for-POMDPs) | [References](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References) 
 
@@ -31,10 +37,10 @@ train.py is manipulated against a belief state provided by env.py and eval.py. I
 choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
 
 **F1**
-remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by pragmatic application of psychology theory to data artifacts in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). Hypothetical competence increases undergo compliance according to strict, consistent benachmarks before adjustments are selected for promotion.
+remains a component of a **`ToMCoordScore`** as do the learning issues associated with AI prediction/recall harmonics. These are curated by pragmatic application of psychology theory to data artifacts in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). Hypothetical competence increases undergo compliance according to strict, consistent benachmarks before adjustments are selected for promotion.
 
 **`ToMCoordScore`** 
-is a relatable metric for an applied, contextualised 'theory of mind' combines success, coordination efficiency, intention prediction, switch accuracy, ambiguity efficiency, collision rate, deadlock rate, and delay.
+can be understood as a relatable metric for an applied, contextualised 'theory of mind' combines success, coordination efficiency, intention prediction, switch accuracy, ambiguity efficiency, collision rate, deadlock rate, and delay.
 
 **Candidates**
 are promoted after successful three and five seed multicomparison tasks from baseline (1F 0.00) at 0 to 800 episodes. Subsequent inference evaluations run for 140,000 episodes. choice_context_analysis JSON is printed at end of each run for inspection. Results show that auxiliary opponent-state prediction, plus context-conditioned policy shaping, improves coordination in a fixed, partially observable, negotiation benchmark. The model learns a control-relevant internal summary of partner behaviour that functionally behaves like a "guide to life" and increasingly informs action timing with training.
@@ -42,21 +48,70 @@ are promoted after successful three and five seed multicomparison tasks from bas
 **See also:**
 [Benchmark Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Benchmark-Metrics) | [Figures](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Math-and-Metrics) | [Method: Training](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Method:-Training) | [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md)
 
-## **Early analysis**
+## Results so far
 
-**The `800 -> 140k`**
+### Per-seed metrics
+| Seed | Decision | Baseline ToMCoordScore | Candidate ToMCoordScore | Baseline Deadlock | Candidate Deadlock | Baseline Collision | Candidate Collision | Baseline Success | Candidate Success |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 7  | keep | 0.0994 | 0.1783 | 0.10 | 0.10 | 0.35 | 0.35 | 0.55 | 0.55 |
+| 11 | keep | 0.0613 | 0.1858 | 0.10 | 0.10 | 0.40 | 0.35 | 0.50 | 0.55 |
+| 17 | keep | 0.0994 | 0.2335 | 0.10 | 0.10 | 0.35 | 0.30 | 0.55 | 0.60 |
+| 23 | keep | 0.1855 | 0.2285 | 0.10 | 0.10 | 0.25 | 0.30 | 0.65 | 0.60 |
+| 29 | keep | 0.1089 | 0.2012 | 0.10 | 0.10 | 0.35 | 0.30 | 0.55 | 0.60 |
+
+### Aggregate means
+- baseline `ToMCoordScore`: **0.1109**
+- candidate `ToMCoordScore`: **0.2054**
+- baseline `DeadlockRate`: **0.10**
+- candidate `DeadlockRate`: **0.10**
+- baseline `CollisionRate`: **0.34**
+- candidate `CollisionRate`: **0.32**
+- baseline `SuccessRate`: **0.56**
+- candidate `SuccessRate`: **0.58**
+- baseline `AmbiguityEfficiency`: **0.0900**
+- candidate `AmbiguityEfficiency`: **0.1267**
+- baseline `IntentionPredictionF1`: **0.0**
+- candidate `IntentionPredictionF1`: **0.4141**
+- baseline `StrategySwitchAccuracy`: **0.50**
+- candidate `StrategySwitchAccuracy`: **0.54**
+
+### Inference learning improvements after 140,000 episodes
+
+### **Early analysis of 140k pipeline**
+
+`seed7`: `ToMCoordScore 0.4654`
+`seed11`: `ToMCoordScore 0.4196`
+branch mean: `0.4425`
+
+**`800 -> 140k`**
 trajectory shows appears a hybrid of: recurrent partial-observability learning, auxiliary opponent modeling, and policy hardening under shaped inductive bias.
-**At `800`** 
-the model already has the full current form, but behaviour is still relatively local and sharp.
-local `800` runs already beat baseline
-**At `140k`** the same form becomes more internally consistent and more strongly shaped by its built-in priors.
-**`140k` improves `ToMCoordScore`, intention prediction, and switch accuracy.** 
+
+**`800`** 
+the model already has the full current form, but behaviour is still relatively local and sharp. local `800` runs already beat baseline.
+
+**`140k`** 
+the same form becomes more internally consistent and more strongly shaped by its built-in priors.
+
+**`140k`improves `ToMCoordScore`, intention prediction, and switch accuracy.** 
+
 **However, seeds become slower and somewhat more deadlock-prone.** 
+
+**The ToM-enabled line**
+did not just increase a diagnostic belief metric. It improved behavioural variables that matter for social coordination, especially switch timing and deadlock avoidance. The benchmark was designed to punish fake safety through passivity, so this could be considered successful.
+
+**However,** 
+better belief quality and higher switch accuracy did not automatically produce clean success in every ambiguity-heavy family. In some settings, especially false_friend and ambiguous_commit, the policy appears to become more decisive without becoming fully calibrated. This appeared to sometimes convert deadlock into collision or timeout, rather than into clean resolution.
+
+**"More training”** 
+does not appear to be a universal solution. The cross-seed picture suggests that about 130k is the safer branch-level stopping point. It improves both seeds. By contrast, 140k improves seed 7 but harms seed 11. That looks like seed-sensitive overtraining rather than a stable branch-wide gain.
+
+**See also:**
+[Method: Conceptual Right of Way](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Method:-Conceptual-Right%E2%80%90of%E2%80%90Way)
 
 ## **Further Study**
 
 **Further study** 
-is required for newly trained v6 and v7 incumbents at `140k`.
+is required for fully qualified incumbents at `140k`.
 
 **Current**
 research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
@@ -87,40 +142,14 @@ Python, PyTorch, NumPy, FastAPI, Uvicorn, Modal, CSV/JSON artifact logging, resu
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-interaction.png)
 
-## Autoresearch loop: train.py adjusts: eval.py env.py prepare.py and [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md#program) stay consistent
+## Autoresearch loop
+
+train.py adjusts: eval.py env.py prepare.py and [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md#program) stay consistent
 
 ![example](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/pthon-alteration-pic.png)
 
 ### Candidate promoted after 1-3-5 multiseed comparisons at 800 episodes
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-pic-2.png)
-
-### Per-seed metrics
-
-| Seed | Decision | Baseline ToMCoordScore | Candidate ToMCoordScore | Baseline Deadlock | Candidate Deadlock | Baseline Collision | Candidate Collision | Baseline Success | Candidate Success |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 7  | keep | 0.0994 | 0.1783 | 0.10 | 0.10 | 0.35 | 0.35 | 0.55 | 0.55 |
-| 11 | keep | 0.0613 | 0.1858 | 0.10 | 0.10 | 0.40 | 0.35 | 0.50 | 0.55 |
-| 17 | keep | 0.0994 | 0.2335 | 0.10 | 0.10 | 0.35 | 0.30 | 0.55 | 0.60 |
-| 23 | keep | 0.1855 | 0.2285 | 0.10 | 0.10 | 0.25 | 0.30 | 0.65 | 0.60 |
-| 29 | keep | 0.1089 | 0.2012 | 0.10 | 0.10 | 0.35 | 0.30 | 0.55 | 0.60 |
-
-### Aggregate means
-- baseline `ToMCoordScore`: **0.1109**
-- candidate `ToMCoordScore`: **0.2054**
-- baseline `DeadlockRate`: **0.10**
-- candidate `DeadlockRate`: **0.10**
-- baseline `CollisionRate`: **0.34**
-- candidate `CollisionRate`: **0.32**
-- baseline `SuccessRate`: **0.56**
-- candidate `SuccessRate`: **0.58**
-- baseline `AmbiguityEfficiency`: **0.0900**
-- candidate `AmbiguityEfficiency`: **0.1267**
-- baseline `IntentionPredictionF1`: **0.0**
-- candidate `IntentionPredictionF1`: **0.4141**
-- baseline `StrategySwitchAccuracy`: **0.50**
-- candidate `StrategySwitchAccuracy`: **0.54**
-
-## Inference learning improvements after 140,000 episodes
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/modal-log-pic-2.jpg)
