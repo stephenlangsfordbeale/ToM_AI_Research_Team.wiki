@@ -34,7 +34,7 @@ choice_context_analysis JSON is printed following each run for inspection. Train
 remains a component of a new combined 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex).
 
 **F1**
-F1 remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by pragmatic application of psychology theory to data artifacts in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). Hypothetical competence increases undergo compliance according to strict, consistent benachmarks before adjustments are selected for promotion.
+remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by pragmatic application of psychology theory to data artifacts in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). Hypothetical competence increases undergo compliance according to strict, consistent benachmarks before adjustments are selected for promotion.
 
 **Candidates**
 are promoted after successful three and five seed multicomparison tasks from baseline (1F 0.00) at 0 to 800 episodes. Subsequent inference evaluations run for 140,000 episodes. choice_context_analysis JSON is printed at end of each run for inspection. Results show that auxiliary opponent-state prediction, plus context-conditioned policy shaping, improves coordination in a fixed, partially observable, negotiation benchmark. The model learns a control-relevant internal summary of partner behaviour that functionally behaves like a "guide to life" and increasingly informs action timing with training.
@@ -45,21 +45,24 @@ are promoted after successful three and five seed multicomparison tasks from bas
 ## **Early analysis**
 
 **Current**
-Current research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
+research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
 
 **Degeneration**
 has been seen at the 130,000 - 140,000 episode mark, with some seeds possibly suffering from effects comparable to the 'cognitive load' observed by [Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Operationally, for small models with little compute and no cloud inference, this may be little more than a respawn timing issue.
 
-**Early analysis**
-of the `800 -> 140k` trajectory shows it appears a hybrid of: recurrent partial-observability learning, auxiliary opponent modeling, and policy hardening under shaped inductive bias.
-At `800`: the model already has the full current form, but behaviour is still relatively local and sharp.
+**The `800 -> 140k`**
+trajectory shows appears a hybrid of: recurrent partial-observability learning, auxiliary opponent modeling, and policy hardening under shaped inductive bias.
+**At `800`** 
+the model already has the full current form, but behaviour is still relatively local and sharp.
 local `800` runs already beat baseline
-At `140k`: the same form becomes more internally consistent and more strongly shaped by its built-in priors.
-`140k` improves `ToMCoordScore`, intention prediction, and switch accuracy. 
-However, seeds become slower and somewhat more deadlock-prone. OMX Autoresearch techiques are proving effective in reducing trade-off in multiseed comparisons. We see predictable levelling of abilities across seeds as weak seeds improve and strong decline. However, weaknesses are reduced while ToM is still rising. Further study is required for newly trained v6 and v7 incumbents at `140k`.
+**At `140k`** the same form becomes more internally consistent and more strongly shaped by its built-in priors.
+**`140k` improves `ToMCoordScore`, intention prediction, and switch accuracy.** 
+**However, seeds become slower and somewhat more deadlock-prone.** 
 
 **Further Study**
 directions include: 
+**Methods** 
+are proving effective in reducing trade-off in multiseed comparisons. We see predictable levelling of abilities across seeds as weak seeds improve and strong decline. Weaknesses are reduced while ToM is still rising. Further study is required for newly trained v6 and v7 incumbents at `140k`.
 **Separating**
 belief learning from policy more cleanly, closer to [Believer](https://proceedings.mlr.press/v202/wang23p/wang23p.pdf) or [RPSP](https://arxiv.org/abs/1803.01489).
 **Moving**
