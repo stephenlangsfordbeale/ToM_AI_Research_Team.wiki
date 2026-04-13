@@ -25,13 +25,10 @@ becomes how to effectively replicate application of ToM rather than reproduce th
 ### **Method:**
 
 **Via prepare.py**
-Via prepare.py, train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
+train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
 
 **Data artifact** 
 choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
-
-**F1**
-remains a component of a new combined 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by applying psychology theory in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex).
 
 **F1**
 remains a component of the 'ToMscore' as do the learning issues associated with AI prediction/recall harmonics. These are curated by pragmatic application of psychology theory to data artifacts in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). Hypothetical competence increases undergo compliance according to strict, consistent benachmarks before adjustments are selected for promotion.
@@ -44,12 +41,6 @@ are promoted after successful three and five seed multicomparison tasks from bas
 
 ## **Early analysis**
 
-**Current**
-research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
-
-**Degeneration**
-has been seen at the 130,000 - 140,000 episode mark, with some seeds possibly suffering from effects comparable to the 'cognitive load' observed by [Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Operationally, for small models with little compute and no cloud inference, this may be little more than a respawn timing issue.
-
 **The `800 -> 140k`**
 trajectory shows appears a hybrid of: recurrent partial-observability learning, auxiliary opponent modeling, and policy hardening under shaped inductive bias.
 **At `800`** 
@@ -59,10 +50,19 @@ local `800` runs already beat baseline
 **`140k` improves `ToMCoordScore`, intention prediction, and switch accuracy.** 
 **However, seeds become slower and somewhat more deadlock-prone.** 
 
-**Further Study**
-directions include: 
-**Methods** 
-are proving effective in reducing trade-off in multiseed comparisons. We see predictable levelling of abilities across seeds as weak seeds improve and strong decline. Weaknesses are reduced while ToM is still rising. Further study is required for newly trained v6 and v7 incumbents at `140k`.
+## **Further Study**
+
+**Further study** 
+is required for newly trained v6 and v7 incumbents at `140k`.
+
+**Current**
+research questions include: if latent partner modelling helps cooperation (Sultana et al., 2025), whether context-sensitive shaping helps make that cooperation more tactful, robust, and productive, plus identifying where the system becomes too cautious or sticky from an overly-assertive start. 
+
+**Degeneration**
+has been seen at the 130,000 - 140,000 episode mark, with some seeds possibly suffering from effects comparable to the 'cognitive load' observed by [Lebiere et al. (2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Operationally, for small models with little compute and no cloud inference, this may be little more than a respawn timing issue.
+
+## Areas for additional research
+
 **Separating**
 belief learning from policy more cleanly, closer to [Believer](https://proceedings.mlr.press/v202/wang23p/wang23p.pdf) or [RPSP](https://arxiv.org/abs/1803.01489).
 **Moving**
