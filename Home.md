@@ -36,6 +36,30 @@
 - baseline `StrategySwitchAccuracy`: **0.50**
 - candidate `StrategySwitchAccuracy`: **0.54**
 
-## Inference learning eval after 140,000 episodes
+## Inference learning improvements after 140,000 episodes
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/modal-log-pic-2.jpg)
+
+**What Our Learning Trajectory Looks Like**
+
+`800 -> 140k` trajectory appears a hybrid of:
+
+1. recurrent partial-observability learning,
+2. auxiliary opponent modeling,
+3. policy hardening under shaped inductive bias.
+
+- `800`: the model already has the full current form, but behavior is still relatively local and sharp.
+- `140k`: the same form becomes more internally consistent and more strongly shaped by its built-in priors.
+- local `800` runs already beat baseline
+- `140k` improves `ToMCoordScore`, intention prediction, and switch accuracy
+- but becomes slower and somewhat more deadlock-prone
+
+**Where This Suggests Going Next**
+
+To move closer to the stronger research line, the natural next steps are:
+
+- Separate belief learning from policy more cleanly, closer to [Believer](https://proceedings.mlr.press/v202/wang23p/wang23p.pdf) or [RPSP](https://arxiv.org/abs/1803.01489).
+- Move from static partner type to dynamic latent intention.
+- Reduce hand-coded logit shaping and test whether learned belief alone can support the switch.
+- Add online inference of partner goal or mode, closer to [SOM](https://arxiv.org/abs/1802.09640).
+- Test generalization to unseen partner policies or held-out scenario compositions, via [ToMnet](https://arxiv.org/abs/1802.07740).
