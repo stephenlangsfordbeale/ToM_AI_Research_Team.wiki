@@ -2,7 +2,7 @@
 
 # Abstract
 
-Automated AI agents are arguably more clearly defined by their actions, environment, experience and relationships than chat windows.
+Automated AI agents are arguably more clearly defined by their actions, environment, experience and relationships than the chat interfaces currently associated with AI interaction.
 
 I tested regular F1 prediction/recall harmonising associated with 'Theory of Mind' (ToM) on a practical agentic use-case, an 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive. Applied Bayesian 'Theory of Mind' seemed to create a persistent 'hard pocket' where urgency and efficiency pressure push the policy into bad tradeoffs. 
 
