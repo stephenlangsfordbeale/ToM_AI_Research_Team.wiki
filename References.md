@@ -1,4 +1,5 @@
-Chades, I., Pascal, L. V., Nicol, S., Fletcher, C. S., & Ferrer‐Mestres, J. (2021). A primer on partially observable Markov decision processes (POMDPs). Methods in Ecology and Evolution, 12(11), 2058–2072. https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210X.13692
+Chades, I., Pascal, L. V., Nicol, S., Fletcher, C. S., & Ferrer‐Mestres, J. (2021). A primer on partially observable Markov decision processes (POMDPs). Methods in Ecology and Evolution, 12(11), 2058–2072.
+https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210X.13692
 
 Cuzzolin F, Morelli A, Cîrstea B, Sahakian BJ (2020). Knowing me, knowing you: theory of mind in AI. Psychological Medicine 1 5. 
 https://doi.org/10.1017/S0033291720000835
@@ -10,7 +11,7 @@ Hoerger, M., Kurniawati, H., Kroese, D., & Ye, N. (2022). Adaptive discretizatio
 Krasnytskyi, N., & Cuzzolin, F. (2025). Evaluating Machine Theory of Mind: A Critical Analysis of ToMnet-N. ToM4AI 2025, 4, 60. 
 https://www.academia.edu/download/123035967/Proceedings_of_1st_Workshop_on_Advancing_Artificia.pdf#page=63
 
-Kurniawati, H. (2022). Partially observable markov decision processes and robotics. Annual review of control, robotics, and autonomous systems, 5(1), 253–277. 
+Kurniawati, H. (2022). Partially observable markov decision processes and robotics. Annual review of control, robotics, and autonomous systems, 5(1), 253–277. https://arxiv.org/abs/2107.07599
 
 Lebiere, C., Pirolli, P., Johnson, M., Martin, M., & Morrison, D. (2025). Cognitive Models for Machine Theory of Mind. Topics in Cognitive Science, 17(2), 268–290. https://doi.org/https://doi.org/10.1111/tops.12773 
 
