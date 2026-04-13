@@ -17,7 +17,7 @@ or an 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/ste
 becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
 **See also:**
-[Benchmark Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Benchmark-Metrics) | [Math and Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Math-and-Metrics) | [Method: Training](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Method:-Training) | [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md) 
+[Applications and Motivation](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Applications-and-motivation) | [Math and Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Math-and-Metrics) | [Autoresearch for POMDPs](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Autoresearch-for-POMDPs) | [References](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References) 
 
 ### **Method:**
 
