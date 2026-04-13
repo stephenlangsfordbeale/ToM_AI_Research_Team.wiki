@@ -4,18 +4,18 @@ Unlike chat interfaces, automated AI agents are arguably more clearly defined by
 
 We tested regular F1 prediction/recall harmonising associated with 'Theory of Mind' (ToM) on a practical agentic use-case, an 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive. Applied Bayesian 'Theory of Mind' seemed to create a persistent 'hard pocket' where urgency and efficiency pressure push the policy into bad tradeoffs. 
 
-This aligns with studies criticising the pursuit of AI ToM (Cuzzolin et al., 2020; Krasnytskyi & Cuzzolin, 2025). Experiments using partially observable markov decision processes (POMDPs) for AI suggest using additional principles for effective use of partially observable policies (Hoerger et al., 2022; Hoerger et al., 2023).
+This aligns with studies criticising the pursuit of AI ToM (Cuzzolin et al., 2020; Krasnytskyi & Cuzzolin, 2025). Studies on partially observable markov decision processes (POMDPs) for AI suggest layering additional principles for effective use of policies towards partially observable states (Hoerger et al., 2022; Hoerger et al., 2023).
 
-Adding a context layer abandons the quest for 'Theory of Mind' but led immediately to more sophisticated, cooperative, successful behaviours. Deadlocks previously met with polite passivity were replaced with productive exploratory negotiation.
+In the current study, adding a context layer abandoned the quest for 'Theory of Mind' but led immediately to more sophisticated, cooperative, successful behaviours. For example, deadlocks previously met with polite passivity were replaced with productive exploratory negotiation.
 
-Typical F1 trade-offs remain, and are curated by applying psychology theory in an Autoresearch-style loop with OMX.
-
-The current study hopes to replicate human application of ToM rather than the concept itself:
+The aim becomes how to effectively replicate application of ToM rather than reproduce the concept itself:
 
 - negotiated coordination under uncertainty
 - inferring another participant’s likely stance or posture
 - using that inference to reduce friction, delay, clash, and breakdown
 - supporting smoother coexistence in shared constrained environments
+
+Typical F1 trade-offs remain, and are curated by applying psychology theory in an Autoresearch-style loop with OMX.
 
 Current research questions:
 
