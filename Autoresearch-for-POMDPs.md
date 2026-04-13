@@ -104,7 +104,7 @@ A useful benchmark table should report return, runtime, alpha-vector count, and 
 
 Chades et al. (2021) states POMDP solutions are often hard to visualize and interpret. Policy graphs can reach thousands of nodes, and alpha-vector count is a practical indicator of interpretability difficulty. It also shows some policies can be simplified into compact, human-readable rules.
 
-An autonomous loop can optimize not only return, but also:
+An autonomous loop can optimise not only return, but also:
 
 - Fewer alpha-vectors.
 - Fewer policy graph nodes.
@@ -116,7 +116,9 @@ This directly supports Chades et al. (2021)'s call for more interpretable soluti
 
 ## 6. Build Interpretability Aids
 
-Applied domains may value explanation over pure performance. So we configure the agent to generate artifacts after each run:
+Applied domains may value explanation over pure performance. 
+
+So I configured the agent to generate artifacts after each run:
 
 - Policy graph simplifications.
 - Dominant alpha-vector regions.
@@ -139,7 +141,7 @@ score = return - lambda1 * runtime - lambda2 * alpha_count - lambda3 * policy_gr
 
 This preserves the core autoresearch spirit: constrained edits, repeatable scoring, and overnight iteration.
 
-## Remember
+## Value set
 
 - Karpathy's repo is centered on small-scale LLM training, so for POMDP work we borrow methodology, not the exact software stack.
-- Retaining a multi-objective from day one – performance, compute, and explanation quality – allows for meaningful experimental study. If optimising only for reward, interpretability can regress. 
+- Retain a multi-objective from day one – performance, compute, and explanation quality – allows for meaningful experimental study. If optimising only for reward, interpretability can regress. 
