@@ -7,7 +7,7 @@ DOI: 10.1111/2041-210X.13692.
 
 ## Karpathy's autoresearch is used here as a research loop template, not as a drop-in POMDP solver.
 
-Autoresearch (AR) is a strong fit for POMDP engineering loops: solver tuning, benchmarking, code optimization, compact policy search, and interpretability tooling. The primer highlights repetitive, high-dimensional design choices under expensive evaluation, where constrained autonomous experimentation is useful.
+Autoresearch (AR) is a strong fit for POMDP engineering loops: solver tuning, benchmarking, code optimization, compact policy search, and interpretability tooling. Chades et al. (2021) highlights repetitive, high-dimensional design choices under expensive evaluation, where constrained autonomous experimentation is useful.
 
 ## AR's core pattern is:
 
