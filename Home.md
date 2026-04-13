@@ -69,7 +69,7 @@ Current research questions:
 
 # Analysis (ongoing)
 
-**What Our Learning Trajectory Looks Like**
+**Machine Learning Trajectory**
 
 `800 -> 140k` trajectory appears a hybrid of:
 
@@ -83,11 +83,9 @@ Current research questions:
 - `140k` improves `ToMCoordScore`, intention prediction, and switch accuracy
 - but becomes slower and somewhat more deadlock-prone
 – OMX Autoresearch techiques proving effective in reducing trade-off in multiseed comparisons
-– With predictable levelling of ability across seeds
+– predictable levelling of abilities across seeds as weak seeds improve and strong decline
 
-**Where This Suggests Going Next**
-
-The natural next steps are:
+**Further Study**
 
 - Separate belief learning from policy more cleanly, closer to [Believer](https://proceedings.mlr.press/v202/wang23p/wang23p.pdf) or [RPSP](https://arxiv.org/abs/1803.01489).
 - Move from static partner type to dynamic latent intention.
