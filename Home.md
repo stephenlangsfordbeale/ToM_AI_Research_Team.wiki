@@ -1,12 +1,27 @@
 # Abstract
 
-We tested regular F1 prediction/recall harmonising on a practical use-case 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive.
+Unlike chat interfaces, automated AI agents are arguably more clearly defined by their actions, environment, experience and relationships.
+
+We tested regular F1 prediction/recall harmonising associated with 'Theory of Mind' (ToM) on a practical agentic use-case, an 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive.
 
 Bayesian 'Theory of Mind' development policy seemed to create a persistent 'hard pocket' where urgency and efficiency pressure push the policy into bad tradeoffs.
 
-Adding a context layer abandons 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. Deadlocks previously met with polite passivity were replaced with productive exploratory negotiation.
+Adding a context layer abandons the quest for 'Theory of Mind' but leads immediately to more sophisticated, cooperative, successful behaviours. Deadlocks previously met with polite passivity were replaced with productive exploratory negotiation.
 
-Typical F1 trade-offs reamin, and are curated by applying psychology theory in an Autoresearch-style loop with OMX.
+Typical F1 trade-offs remain, and are curated by applying psychology theory in an Autoresearch-style loop with OMX.
+
+The current study hopes to replicate human application of ToM rather than the concept itself:
+
+- negotiated coordination under uncertainty
+- inferring another participant’s likely stance or posture
+- using that inference to reduce friction, delay, clash, and breakdown
+- supporting smoother coexistence in shared constrained environments
+
+Current research questions:
+
+- does latent partner modeling help cooperation?
+- does context-sensitive shaping help make that cooperation more tactful and robust?
+- where does the system become too cautious or sticky?
 
 # Method
 
