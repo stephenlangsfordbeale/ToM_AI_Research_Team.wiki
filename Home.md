@@ -77,6 +77,14 @@ are promoted after successful three and five seed multicomparison tasks from bas
 
 ### Inference learning improvements after 140,000 episodes
 
+[Heatmaps](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/heatmap-140k-v5-7-11.png)
+
+[Normalised Transitions](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/normalised%20transitions%20heatmap-v5-140-7-11.png)
+
+[Mean Belief Confidence Step-by-Step](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/heatmap-140k-v5-7-11.png)
+
+[Action distribution](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/action-distribution-140k-v5-7-11.png)
+
 ### **Early analysis of 140k pipeline**
 
 `seed7`: `ToMCoordScore 0.4654`
@@ -94,7 +102,9 @@ the same form becomes more internally consistent and more strongly shaped by its
 
 **`140k`improves `ToMCoordScore`, intention prediction, and switch accuracy.** 
 
-**However, seeds become slower and somewhat more deadlock-prone.** 
+**However, seeds become slower and somewhat more deadlock-prone.**
+
+**Yet to face 3-gate multiseed comparison** 
 
 **The ToM-enabled line**
 did not just increase a diagnostic belief metric. It improved behavioural variables that matter for social coordination, especially switch timing and deadlock avoidance. The benchmark was designed to punish fake safety through passivity, so this could be considered successful.
