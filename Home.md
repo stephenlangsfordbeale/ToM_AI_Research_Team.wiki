@@ -77,13 +77,7 @@ are promoted after successful three and five seed multicomparison tasks from bas
 
 ### Inference learning improvements after 140,000 episodes
 
-[Mean Belief Confidence Step-by-Step](notebooks/Graph images/mean-belief-confidence-step-by-step-140-v5-7-11.png)
-
-[Heatmaps](notebooks/Graph images/normalised transitions heatmap-v5-140-7-11.png)
-
-[Normalised Transitions](notebooks/Graph images/normalised transitions heatmap-v5-140-7-11.png)
-
-[Deltas](notebooks/Graph images/normalised transition deltas.png)
+![Mean Belief Confidence Step-by-Step](notebooks/Graph images/mean-belief-confidence-step-by-step-140-v5-7-11.png)
 
 ### **Early analysis of 140k pipeline**
 
