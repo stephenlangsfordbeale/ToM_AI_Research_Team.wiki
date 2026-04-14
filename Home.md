@@ -148,10 +148,6 @@ to unseen partner policies or held-out scenario compositions, via [ToMnet](https
 
 Python, PyTorch, NumPy, FastAPI, Uvicorn, Modal, CSV/JSON artifact logging, resumable checkpointing, and notebook-based result inspection. The project used a fixed benchmark environment and fixed evaluation code. Long-run reporting was consolidated into in-project report packs with SVG charts and Markdown summaries.
 
-### Trained human-in-the-loop with OMX
-
-![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-interaction.png)
-
 ## Autoresearch loop
 
 train.py adjusts: eval.py env.py prepare.py and [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md#program) stay consistent
@@ -159,7 +155,5 @@ train.py adjusts: eval.py env.py prepare.py and [program.md](https://github.com/
 ![example](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/pthon-alteration-pic.png)
 
 ### Candidate promoted after 1-3-5 multiseed comparisons at 800 episodes
-
-![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/omx-pic-2.png)
 
 ![alt](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/modal-log-pic-2.jpg)
