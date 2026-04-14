@@ -1,5 +1,6 @@
 # Belief state training with Autoresearch
-### **Abstract:**
+
+# Abstract
 
 **Automated AI agents**
 are more clearly defined by their actions, environment, experience and relationships than 'artifical intelligence' taken as a whole. Agentic AI development may therefore benefit from acknowledging contextualised, enactive, 'bio-psycho-socio-cultural' models of cognition. I tested regular F1 prediction/recall harmonics associated with AI 'Theory of Mind' (ToM) on a practical agentic use-case, an 'ambiguous bottleneck' task. Narrow-margin contests deadlocked and conflict style hardened assertive. Under operational pressure, applied Bayesian 'Theory of Mind' seemed to create a persistent 'hard pocket' where urgency and efficiency push the policy into stingy, rergrettable tradeoffs. This aligns with criticism of AI ToM research ([Cuzzolin et al., 2020; Krasnytskyi & Cuzzolin, 2025](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References)). 
@@ -28,7 +29,7 @@ Nonetheless results so far echo existing research into AI ToM including rising l
 **See also:**
 [Applications and Motivation](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Applications-and-motivation) | [Autoresearch for POMDPs](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Autoresearch-for-POMDPs) | [References](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References) 
 
-### **Method:**
+# Method:
 
 **Via prepare.py**
 train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
@@ -48,7 +49,7 @@ are promoted after successful three and five seed multicomparison tasks from bas
 **See also:**
 [Benchmark Metrics](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Benchmark-Metrics) | [Figures](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Math-and-Metrics) | [Method: Training](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Method:-Training) | [program.md](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/program.md)
 
-## Results so far
+# Results so far
 
 ### Per-seed metrics
 | Seed | Decision | Baseline ToMCoordScore | Candidate ToMCoordScore | Baseline Deadlock | Candidate Deadlock | Baseline Collision | Candidate Collision | Baseline Success | Candidate Success |
