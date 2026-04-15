@@ -4,7 +4,8 @@
 
 ## [Click here or fbf780822c503481c0.gradio.live](https://fbf780822c503481c0.gradio.live/)
 
-![## Candidate 140k vs. Reference 800](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/candidate-v-reference.png)
+## Candidate vs Reference (140k vs 800 training episodes)
+![Candidate 140k vs. Reference 800](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/candidate-v-reference.png)
 
 # Abstract
 
