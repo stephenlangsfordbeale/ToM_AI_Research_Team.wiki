@@ -24,11 +24,14 @@ or an 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/ste
 **The aim**
 becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
-Distinctly, the latent is a static partner type defined by a context which is mostly **explicitly observed**, not inferred: urgency, norm, margin, and evidence-release are in the observation vector. However, all opponents are designed to be not only challenging but also inconsistent, honining the agent's ability to "read-the-room" rather than fall back on schema.
+**Distinctly** 
+the latent is a static partner type defined by a context which is mostly **explicitly observed**, not inferred: urgency, norm, margin, and evidence-release are in the observation vector. However, all opponents are designed to be not only challenging but also inconsistent, honining the agent's ability to "read-the-room" rather than fall back on schema.
 
-The agent solution is best described as a recurrent state estimator or context-sensitive logit-shaping controller than a dynamic belief set for long-term short-horizon intention.
+**The agent solution**
+is best described as a recurrent state estimator or context-sensitive logit-shaping controller than a dynamic belief set for long-term short-horizon intention.
 
-Nonetheless results so far echo existing research into AI ToM including rising levels of co-operative strategies [Sultana et al., 2025](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). While models have been seen to display innovative solutions [(Rabinowitz et al., 2018)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References) by using a combination of existing characteristics to imitate behaviours seemingly beyond their scope, they sometimes appear ignorant of exisiting resources.
+**Nonetheless results so far echo existing research into AI ToM** 
+including rising levels of co-operative strategies [(Sultana et al., 2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). While models have been seen to display innovative solutions [(Rabinowitz et al., 2018)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References) by using a combination of existing characteristics to imitate behaviours seemingly beyond their scope, they sometimes appear ignorant of exisiting resources.
 
 **See also:**
 [Applications and Motivation](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Applications-and-motivation) | [Autoresearch for POMDPs](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Autoresearch-for-POMDPs) | [References](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References) 
