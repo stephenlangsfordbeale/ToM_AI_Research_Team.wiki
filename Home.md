@@ -2,7 +2,7 @@
 
 # Gradio demo live till April 21
 
-## [Click here or fbf780822c503481c0.gradio.live](https://0f8d604744ceb8a371.gradio.live/)
+## [Click here or got to – fbf780822c503481c0.gradio.live](https://0f8d604744ceb8a371.gradio.live/)
 
 # Abstract
 
