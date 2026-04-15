@@ -1,5 +1,11 @@
 # Belief state training with Autoresearch
 
+# Gradio demo live till April 21
+
+## [Click here or fbf780822c503481c0.gradio.live](https://fbf780822c503481c0.gradio.live/)
+
+![## Candidate 140k vs. Reference 800](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/candidate-v-reference.png)
+
 # Abstract
 
 **Automated AI agents**
@@ -38,7 +44,7 @@ train.py is manipulated against a belief state provided by env.py and eval.py. I
 choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
 
 **F1**
-remains a component of a **`ToMCoordScore`** as do the learning issues associated with AI prediction/recall harmonics. These are curated by pragmatic application of psychology theory to data artifacts in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). Hypothetical competence increases undergo compliance according to strict, consistent benachmarks before adjustments are selected for promotion.
+remains a component of a **`ToMCoordScore`** as do the learning issues associated with AI prediction/recall harmonics. These are curated by pragmatic application of psychology theory to data artifacts in an Autoresearch-style loop with [Yeachan Heo's Oh-My-Codex](https://github.com/Yeachan-Heo/oh-my-codex). Hypothetical competence increases undergo compliance according to strict, consistent benchmarks before adjustments are selected for promotion.
 
 **`ToMCoordScore`** 
 can be understood as a relatable metric for an applied, contextualised 'theory of mind' combines success, coordination efficiency, intention prediction, switch accuracy, ambiguity efficiency, collision rate, deadlock rate, and delay.
