@@ -85,7 +85,7 @@ are promoted after successful three and five seed multicomparison tasks from bas
 - baseline `StrategySwitchAccuracy`: **0.50**
 - candidate `StrategySwitchAccuracy`: **0.54**
 
-### Inference learning improvements for seeds 7 and 11 after warm start to 140,000 episodes training:
+### Opponent handling improvements for seeds 7 and 11 following 140,000 episodes training:
 
 ![Mean Belief Confidence Step-by-Step](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/mean-belief-confidence-step-by-step-140-v5-7-11.png)
 
