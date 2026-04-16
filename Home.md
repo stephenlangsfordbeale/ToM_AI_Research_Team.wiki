@@ -58,7 +58,7 @@ are promoted after successful three and five seed multicomparison tasks from bas
 
 # Results so far
 
-## Multicomparison over 5 seeds and 800 episodes:
+## 1. Multicomparison over 5 seeds and 800 episodes:
 
 ### Per-seed metrics
 | Seed | Decision | Baseline ToMCoordScore | Candidate ToMCoordScore | Baseline Deadlock | Candidate Deadlock | Baseline Collision | Candidate Collision | Baseline Success | Candidate Success |
@@ -85,7 +85,7 @@ are promoted after successful three and five seed multicomparison tasks from bas
 - baseline `StrategySwitchAccuracy`: **0.50**
 - candidate `StrategySwitchAccuracy`: **0.54**
 
-### Opponent handling improvements for seeds 7 and 11 following 140,000 episodes training:
+## 2. Opponent handling improvements for seeds 7 and 11 following 140,000 episodes training:
 
 ![Mean Belief Confidence Step-by-Step](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/mean-belief-confidence-step-by-step-140-v5-7-11.png)
 
