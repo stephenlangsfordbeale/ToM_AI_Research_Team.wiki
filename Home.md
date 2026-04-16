@@ -36,7 +36,7 @@ including rising levels of co-operative strategies [(Sultana et al., 2025)](http
 **See also:**
 [Applications and Motivation](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Applications-and-motivation) | [Autoresearch for POMDPs](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/Autoresearch-for-POMDPs) | [References](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References) 
 
-# Method:
+# Method
 
 **Via prepare.py**
 train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
