@@ -25,7 +25,7 @@ or an 'inferential belief' layer ([Lebiere et al. (2025)](https://github.com/ste
 becomes how to effectively replicate application of ToM rather than reproduce the concept itself. This clarifies goals such as negotiated coordination under uncertainty, inferring another participant’s likely stance or posture, using that inference to reduce friction, delay, clash, and breakdown, and supporting smoother coexistence in shared constrained environments.
 
 **Distinctly** 
-the latent is a static partner type defined by a context which is mostly **explicitly observed**, not inferred: urgency, norm, margin, and evidence-release are in the observation vector. However, all opponents are designed to be not only challenging but also inconsistent, honining the agent's ability to "read-the-room" rather than fall back on schema.
+the latent is a static partner type defined by a context which is mostly **explicitly observed**, not inferred: urgency, norm, margin, and evidence-release are in the observation vector. However, the **opponent's belief state remains unobserved** and all opponents are designed to be not only challenging but also inconsistent, honining the agent's ability to "read-the-room" rather than fall back on schema.
 
 **The agent solution**
 is best described as a recurrent state estimator or context-sensitive logit-shaping controller than a dynamic belief set for long-term short-horizon intention.
