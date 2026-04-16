@@ -58,7 +58,7 @@ are promoted after successful three and five seed multicomparison tasks from bas
 
 # Results so far
 
-### Per-seed metrics
+### Per-seed metrics – multicomparison over 5 seeds and 800 episodes
 | Seed | Decision | Baseline ToMCoordScore | Candidate ToMCoordScore | Baseline Deadlock | Candidate Deadlock | Baseline Collision | Candidate Collision | Baseline Success | Candidate Success |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 7  | keep | 0.0994 | 0.1783 | 0.10 | 0.10 | 0.35 | 0.35 | 0.55 | 0.55 |
