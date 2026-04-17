@@ -202,28 +202,23 @@ Scope
 Version 2 is substantially larger: `+478 / -62` lines of Python code.
 
 Behaviour
-1. **Inference-time ToM decision policy got stricter with smarter context gating**
-Core prior logic changed in `ToMPolicy._apply_decision_prior`.
-
-New concepts:
+1. Inference-time ToM decision policy got stricter with smarter context gating**
+Core prior logic changed in `ToMPolicy._apply_decision_prior`. New concepts:
 `Partner_pressing` / `partner_soft` gating.
 New `soft_reengage` mask boosts `PROCEED/PROBE` and suppresses `WAIT/YIELD` when the partner is soft and margin is not narrow.
 Aim: fewer unnecessary passive loops after evidence release, more timely re-engagement.
 
-2. Contextual experiment mode is much richer (if enabled)
-`ToMPolicy._apply_experiment_bolt_on` expanded heavily:
-Added masks: `safety_first`, `urgency_override`, `opportunism_assert`, `opportunism_yield`, `recovery_yield`, `recovery_assert`.
-
-3. Teacher policy became context/history sensitive
+2. Teacher policy became context/history sensitive
 `Heuristic_teacher_action` now uses previous soft streak and inferred partner action pressure:
 Aim: behavior imitation target is less static and pushes earlier switch from over-caution under pressure.
 
-4. ToM reward shaping stronger and more nuanced
+3. ToM reward shaping stronger and more nuanced
 `Rollout_episode` adds new penalties/rewards tied to pressure, partner style, contested/narrow contexts:
 Likely effect: clearer gradient pressure against prolonged soft actions when urgency/throughput pressure is high, while still rewarding caution in narrow/high-risk contexts.
 Note: this shaping is only for ToM variant (`isinstance(model, ToMPolicy)`), so baseline variant is less affected.
 
-**Training lifecycle (indirect impact on behaviour)
+Training lifecycle (indirect impact on behaviour)
+
 1. Warm-start / resume training support added
 `Train()` now supports checkpoint init and episode offsetting:
 New args: `--init-checkpoint`, `--episode-offset`, `--base-train-episodes`, `--reported-train-episodes`, `--resume-curve-from`, `--save-every`, `--progress-json`, etc.
@@ -236,6 +231,11 @@ Adds dynamic module loading fallback (`_load_repo_module`) for `env`/`eval` impo
 2. Expanded analysis instrumentation
 More mask tracking, turning-point aliases, switch delay, and new `context_sensitive_action_regret` metric.
 This mostly changes observability/reporting, not action selection directly.
+
+3. Contextual experiment mode is much richer
+`ToMPolicy._apply_experiment_bolt_on` expanded heavily.
+Added masks: `safety_first`, `urgency_override`, `opportunism_assert`, `opportunism_yield`, `recovery_yield`, `recovery_assert`.
+Aim: the 'masks' fire to indicate new policy usage under experimental conditions.
 
 Summary
 - With `env.py` and `eval.py` fixed, the **primary behavior delta** growth comes from:
