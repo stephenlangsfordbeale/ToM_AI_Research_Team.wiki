@@ -74,6 +74,8 @@ are promoted after successful three and five seed multicomparison tasks from bas
 | 23 | keep | 0.1855 | 0.2285 | 0.10 | 0.10 | 0.25 | 0.30 | 0.65 | 0.60 |
 | 29 | keep | 0.1089 | 0.2012 | 0.10 | 0.10 | 0.35 | 0.30 | 0.55 | 0.60 |
 
+'Keep' conditions: mean DeadlockRate not worse, mean ToMCoordScore higher, mean CollisionRate lower or equal, mean SuccessRate higher or equal, and no catastrophic single-seed regression.
+
 ### Aggregate means
 - baseline `ToMCoordScore`: **0.1109**
 - candidate `ToMCoordScore`: **0.2054**
@@ -99,6 +101,8 @@ are promoted after successful three and five seed multicomparison tasks from bas
 | 23 | 3 | 0.389490 | 0.55 | 0.10 | 0.15 | 15.30 | 0.714216 | 0.90 | 0.175000 |
 | 17 | 4 | 0.373641 | 0.55 | 0.15 | 0.10 | 15.25 | 0.688511 | 0.95 | 0.133333 |
 | 11 | 5 | 0.343408 | 0.50 | 0.15 | 0.15 | 14.85 | 0.712918 | 0.90 | 0.137500 |
+
+'Keep' conditions: mean DeadlockRate not worse, mean ToMCoordScore higher, mean CollisionRate lower or equal, mean SuccessRate higher or equal, and no catastrophic single-seed regression.
 
 ### Aggregate (800 candidate -> 140k)
 - ToMCoordScore: 0.2265 -> 0.3828 (+0.1563)
