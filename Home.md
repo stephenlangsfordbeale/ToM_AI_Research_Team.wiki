@@ -244,4 +244,4 @@ Summary
   3. More structured ToM reward shaping
   4. Resumed-training machinery that can materially alter learned policy trajectory
 
-The net expected shift is **less passive deadlock under pressure, better context-sensitive switching, and safer caution when margins are narrow.
+The net expected shift is less passive deadlock under pressure, better context-sensitive switching, and safer caution when margins are narrow.
