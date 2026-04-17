@@ -61,7 +61,7 @@ are promoted after successful three and five seed multicomparison tasks from bas
 
 # Results so far
 
-## 1. Multicomparison over 5 seeds and 800 episodes:
+## 1a. Multicomparison over 5 seeds and 800 episodes:
 
 ### Per-seed metrics
 | Seed | Decision | Baseline ToMCoordScore | Candidate ToMCoordScore | Baseline Deadlock | Candidate Deadlock | Baseline Collision | Candidate Collision | Baseline Success | Candidate Success |
@@ -88,7 +88,32 @@ are promoted after successful three and five seed multicomparison tasks from bas
 - baseline `StrategySwitchAccuracy`: **0.50**
 - candidate `StrategySwitchAccuracy`: **0.54**
 
-## 2. Opponent handling improvements for seeds 7 and 11 following 140,000 episodes training:
+## 1b. Multicomparison over 5 seeds and 140,000 episodes
+### Per-seed metrics
+| Seed | Rank | ToMCoordScore | SuccessRate | CollisionRate | DeadlockRate | AverageDelay | IntentionPredictionF1 | StrategySwitchAccuracy | AmbiguityEfficiency |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 29 | 1 | 0.415177 | 0.60 | 0.05 | 0.15 | 15.70 | 0.692334 | 0.90 | 0.141667 |
+| 7  | 2 | 0.392132 | 0.60 | 0.10 | 0.10 | 15.35 | 0.686298 | 0.85 | 0.125000 |
+| 23 | 3 | 0.389490 | 0.55 | 0.10 | 0.15 | 15.30 | 0.714216 | 0.90 | 0.175000 |
+| 17 | 4 | 0.373641 | 0.55 | 0.15 | 0.10 | 15.25 | 0.688511 | 0.95 | 0.133333 |
+| 11 | 5 | 0.343408 | 0.50 | 0.15 | 0.15 | 14.85 | 0.712918 | 0.90 | 0.137500 |
+
+### Aggregate (800 candidate -> 140k)
+ToMCoordScore: 0.2265 -> 0.3828 (+0.1563)
+DeadlockRate: 0.1000 -> 0.1300 (+0.0300)
+CollisionRate: 0.2900 -> 0.1100 (-0.1800)
+SuccessRate: 0.6100 -> 0.5600 (-0.0500)
+IntentionPredictionF1: 0.4148 -> 0.6989 (+0.2841)
+AverageDelay: 11.95 -> 15.29 (+3.34)
+
+### Per-seed deltas (140k vs 800 candidate)
+seed7: ToM +0.2248, Deadlock +0.00, Success +0.05, Collision -0.25
+seed11: ToM +0.0746, Deadlock +0.05, Success -0.15, Collision -0.10
+seed17: ToM +0.1402, Deadlock +0.00, Success -0.05, Collision -0.15
+seed23: ToM +0.1277, Deadlock +0.05, Success -0.10, Collision -0.15
+seed29: ToM +0.2143, Deadlock +0.05, Success +0.00, Collision -0.25
+
+## 3. Initial handling improvements for seeds 7 and 11 following 140,000 episodes training:
 
 ![Mean Belief Confidence Step-by-Step](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/mean-belief-confidence-step-by-step-140-v5-7-11.png)
 
