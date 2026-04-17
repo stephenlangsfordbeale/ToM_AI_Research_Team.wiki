@@ -1,10 +1,8 @@
 # Belief state training with Autoresearch
 
-# Gradio demo live till April 21
-
 ## [Click here for interactive Gradio demo](https://0f8d604744ceb8a371.gradio.live/)
 
-[Click here for Modal notebook](https://modal.com/notebooks/chaosste/main/nb-be0wDn4bhHjlOvwm9QGEcV)
+## [Click here for Modal notebook](https://modal.com/notebooks/chaosste/main/nb-be0wDn4bhHjlOvwm9QGEcV)
 
 # Abstract
 
