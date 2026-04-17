@@ -1,4 +1,4 @@
-# Belief state training with Autoresearch
+# Belief state training for AI agents
 
 ## [Click here for interactive Gradio demo](https://0f8d604744ceb8a371.gradio.live/)
 
