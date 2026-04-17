@@ -198,10 +198,10 @@ train.py adjusts: eval.py env.py prepare.py and [program.md](https://github.com/
 
 ## Behaviour tuning to clear 5-seed comparison gate:
 
-**Scope**
+Scope
 Version 2 is substantially larger: `+478 / -62` lines of Python code.
 
-**Behaviour**
+Behaviour
 1. **Inference-time ToM decision policy got stricter with smarter context gating**
 Core prior logic changed in `ToMPolicy._apply_decision_prior`.
 
@@ -210,38 +210,38 @@ New concepts:
 New `soft_reengage` mask boosts `PROCEED/PROBE` and suppresses `WAIT/YIELD` when the partner is soft and margin is not narrow.
 Aim: fewer unnecessary passive loops after evidence release, more timely re-engagement.
 
-2. **Contextual experiment mode is much richer (if enabled)**
+2. Contextual experiment mode is much richer (if enabled)
 `ToMPolicy._apply_experiment_bolt_on` expanded heavily:
 Added masks: `safety_first`, `urgency_override`, `opportunism_assert`, `opportunism_yield`, `recovery_yield`, `recovery_assert`.
 
-3. **Teacher policy became context/history sensitive**
+3. Teacher policy became context/history sensitive
 `Heuristic_teacher_action` now uses previous soft streak and inferred partner action pressure:
 Aim: behavior imitation target is less static and pushes earlier switch from over-caution under pressure.
 
-4. **ToM reward shaping stronger and more nuanced**
+4. ToM reward shaping stronger and more nuanced
 `Rollout_episode` adds new penalties/rewards tied to pressure, partner style, contested/narrow contexts:
 Likely effect: clearer gradient pressure against prolonged soft actions when urgency/throughput pressure is high, while still rewarding caution in narrow/high-risk contexts.
 Note: this shaping is only for ToM variant (`isinstance(model, ToMPolicy)`), so baseline variant is less affected.
 
-**Training lifecycle (indirect impact on behaviour)**
-1. **Warm-start / resume training support added**
+**Training lifecycle (indirect impact on behaviour)
+1. Warm-start / resume training support added
 `Train()` now supports checkpoint init and episode offsetting:
 New args: `--init-checkpoint`, `--episode-offset`, `--base-train-episodes`, `--reported-train-episodes`, `--resume-curve-from`, `--save-every`, `--progress-json`, etc.
 Likely effect: enables long-horizon continuation and different curriculum positioning without restarting from scratch.
 
-**Non-behavioural changes**
-1. **Import robustness**
-Clear adds dynamic module loading fallback (`_load_repo_module`) for `env`/`eval` import path resilience for operational robustness.
+Non-behavioural changes
+1. Import robustness
+Adds dynamic module loading fallback (`_load_repo_module`) for `env`/`eval` import path resilience for operational robustness.
 
-2. **Expanded analysis instrumentation**
+2. Expanded analysis instrumentation
 More mask tracking, turning-point aliases, switch delay, and new `context_sensitive_action_regret` metric.
 This mostly changes observability/reporting, not action selection directly.
 
-**Summary**
+Summary
 - With `env.py` and `eval.py` fixed, the **primary behavior delta** growth comes from:
   1. Stronger ToM prior action gating
   2. Richer pressure-aware teacher targets
   3. More structured ToM reward shaping
   4. Resumed-training machinery that can materially alter learned policy trajectory
 
-The net expected shift is **less passive deadlock under pressure, better context-sensitive switching, and safer caution when margins are narrow**.
+The net expected shift is **less passive deadlock under pressure, better context-sensitive switching, and safer caution when margins are narrow.
