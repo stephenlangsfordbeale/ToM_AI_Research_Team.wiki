@@ -44,6 +44,8 @@ methods allowed the model to clear a five-multiseed comparison at 800 episodes. 
 **Via prepare.py**
 train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
 
+See [Appendix](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki#behaviour-tuning-to-clear-5-seed-comparison-gate) for a breakdown of alterations required for a baseline model to pass a 5-seed comparison.
+
 **Data artefact** 
 choice_context_analysis JSON is printed following each run for inspection. Training can focus on policy usage quality rather than mind-reading scores. Decision-making can depend upon specific motivation-conditional behaviour analyses.
 
