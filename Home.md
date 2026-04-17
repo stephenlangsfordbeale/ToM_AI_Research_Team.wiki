@@ -201,13 +201,14 @@ train.py adjusts: eval.py env.py prepare.py and [program.md](https://github.com/
 **Scope**
 Version 2 is substantially larger: `+478 / -62` lines of Python code.
 
-**What changed model behavior (most important)**
-1. **Inference-time ToM decision policy got stricter + smarter context gating**
-Core prior logic changed in `ToMPolicy._apply_decision_prior`:
-New concepts in clear:
+**Behaviour**
+1. **Inference-time ToM decision policy got stricter with smarter context gating**
+Core prior logic changed in `ToMPolicy._apply_decision_prior`.
+
+New concepts:
 `Partner_pressing` / `partner_soft` gating.
-New `soft_reengage` mask that boosts `PROCEED/PROBE` and suppresses `WAIT/YIELD` when the partner is soft and margin is not narrow.
-Likely effect: fewer unnecessary passive loops after evidence release, more timely re-engagement.
+New `soft_reengage` mask boosts `PROCEED/PROBE` and suppresses `WAIT/YIELD` when the partner is soft and margin is not narrow.
+Aim: fewer unnecessary passive loops after evidence release, more timely re-engagement.
 
 2. **Contextual experiment mode is much richer (if enabled)**
 `ToMPolicy._apply_experiment_bolt_on` expanded heavily:
@@ -215,7 +216,7 @@ Added masks: `safety_first`, `urgency_override`, `opportunism_assert`, `opportun
 
 3. **Teacher policy became context/history sensitive**
 `Heuristic_teacher_action` now uses previous soft streak and inferred partner action pressure:
-Likely effect: behavior imitation target is less static and pushes earlier switch from over-caution under pressure.
+Aim: behavior imitation target is less static and pushes earlier switch from over-caution under pressure.
 
 4. **ToM reward shaping stronger and more nuanced**
 `Rollout_episode` adds new penalties/rewards tied to pressure, partner style, contested/narrow contexts:
