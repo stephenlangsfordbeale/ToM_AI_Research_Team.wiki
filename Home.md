@@ -113,24 +113,19 @@ are promoted after successful three and five seed multicomparison tasks from bas
 - seed23: ToM +0.1277, Deadlock +0.05, Success -0.10, Collision -0.15
 - seed29: ToM +0.2143, Deadlock +0.05, Success +0.00, Collision -0.25
 
-![Metric correlation heatmap](notebooks/140k/metric-correlation-heatmap.png)
+## Metric correlations
+![Metric correlation heatmap](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/notebooks/140k/metric-correlation-heatmap.png)
 
+## Behavioural outcomes
+![Behaviour](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/notebooks/140k/behaviour-heatmap.png)
 
-## 3. Additional – initial handling improvements for seeds 7 and 11 following 140,000 episodes training:
+## Choice context rates
+![Choice context rates](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/notebooks/140k/context%20x%20action%20heatmap.png)
 
-![Mean Belief Confidence Step-by-Step](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/mean-belief-confidence-step-by-step-140-v5-7-11.png)
+## Success Vs Collision
+![Success Vs Collision](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/blob/main/notebooks/140k/success-rate-tomscore.png)
 
-![Heatmaps](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/heatmap-140k-v5-7-11.png)
-
-![Normalised Transitions](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/normalised%20transitions%20heatmap-v5-140-7-11.png)
-
-![Deltas](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/normalised%20transition%20deltas.png)
-
-### **Early analysis of 140k pipeline**
-
-`seed7`: `ToMCoordScore 0.4654`
-`seed11`: `ToMCoordScore 0.4196`
-branch mean: `0.4425`
+## Early analysis
 
 **`800 -> 140k`**
 trajectory shows appears a hybrid of: recurrent partial-observability learning, auxiliary opponent modeling, and policy hardening under shaped inductive bias.
@@ -144,8 +139,6 @@ the same form becomes more internally consistent and more strongly shaped by its
 **`140k`improves `ToMCoordScore`, intention prediction, and switch accuracy.** 
 
 **However, seeds become slower and somewhat more deadlock-prone.**
-
-**Yet to face 3-gate multiseed comparison** 
 
 **The ToM-enabled line**
 did not just increase a diagnostic belief metric. It improved behavioural variables that matter for social coordination, especially switch timing and deadlock avoidance. The benchmark was designed to punish fake safety through passivity, so this could be considered successful.
@@ -202,3 +195,52 @@ train.py adjusts: eval.py env.py prepare.py and [program.md](https://github.com/
 ## Candidate vs Reference (140k vs 800 training episodes)
 
 ![Candidate 140k vs. Reference 800](https://github.com/New-Psychonaut/ToM_AI_Research_Team/blob/main/notebooks/Graph%20images/candidate-v-reference.png)
+
+## Behaviour tuning to clear 5-seed comparison gate:
+
+**Scope**
+Version 2 is substantially larger: `+478 / -62` lines of Python code.
+
+**What changed model behavior (most important)**
+1. **Inference-time ToM decision policy got stricter + smarter context gating**
+Core prior logic changed in `ToMPolicy._apply_decision_prior`:
+New concepts in clear:
+`Partner_pressing` / `partner_soft` gating.
+New `soft_reengage` mask that boosts `PROCEED/PROBE` and suppresses `WAIT/YIELD` when the partner is soft and margin is not narrow.
+Likely effect: fewer unnecessary passive loops after evidence release, more timely re-engagement.
+
+2. **Contextual experiment mode is much richer (if enabled)**
+`ToMPolicy._apply_experiment_bolt_on` expanded heavily:
+Added masks: `safety_first`, `urgency_override`, `opportunism_assert`, `opportunism_yield`, `recovery_yield`, `recovery_assert`.
+
+3. **Teacher policy became context/history sensitive**
+`Heuristic_teacher_action` now uses previous soft streak and inferred partner action pressure:
+Likely effect: behavior imitation target is less static and pushes earlier switch from over-caution under pressure.
+
+4. **ToM reward shaping stronger and more nuanced**
+`Rollout_episode` adds new penalties/rewards tied to pressure, partner style, contested/narrow contexts:
+Likely effect: clearer gradient pressure against prolonged soft actions when urgency/throughput pressure is high, while still rewarding caution in narrow/high-risk contexts.
+Note: this shaping is only for ToM variant (`isinstance(model, ToMPolicy)`), so baseline variant is less affected.
+
+**Training lifecycle (indirect impact on behaviour)**
+1. **Warm-start / resume training support added**
+`Train()` now supports checkpoint init and episode offsetting:
+New args: `--init-checkpoint`, `--episode-offset`, `--base-train-episodes`, `--reported-train-episodes`, `--resume-curve-from`, `--save-every`, `--progress-json`, etc.
+Likely effect: enables long-horizon continuation and different curriculum positioning without restarting from scratch.
+
+**Non-behavioural changes**
+1. **Import robustness**
+Clear adds dynamic module loading fallback (`_load_repo_module`) for `env`/`eval` import path resilience for operational robustness.
+
+2. **Expanded analysis instrumentation**
+More mask tracking, turning-point aliases, switch delay, and new `context_sensitive_action_regret` metric.
+This mostly changes observability/reporting, not action selection directly.
+
+**Summary**
+- With `env.py` and `eval.py` fixed, the **primary behavior delta** growth comes from:
+  1. Stronger ToM prior action gating
+  2. Richer pressure-aware teacher targets
+  3. More structured ToM reward shaping
+  4. Resumed-training machinery that can materially alter learned policy trajectory
+
+The net expected shift is **less passive deadlock under pressure, better context-sensitive switching, and safer caution when margins are narrow**.
