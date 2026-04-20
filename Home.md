@@ -31,7 +31,7 @@ the latent is a static partner type defined by a context which is mostly **expli
 is best described as a recurrent state estimator or context-sensitive logit-shaping controller than a dynamic belief set for long-term short-horizon intention.
 
 **Nonetheless results so far echo existing research into AI ToM** 
-including rising levels of co-operative strategies [(Sultana et al., 2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Models have been observed using innovative solutions [(Rabinowitz et al., 2018)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References) by using a combination of existing characteristics to imitate behaviours seemingly beyond their scope, they sometimes appear ignorant of exisiting resources.
+including rising levels of co-operative strategies [(Sultana et al., 2025)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References). Models have been observed using innovative solutions [(Rabinowitz et al., 2018)](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki/References) by using a combination of existing characteristics to imitate behaviours seemingly beyond their scope – yet they also sometimes appear ignorant of exisiting resources.
 
 **Likewise the training data:**
 methods allowed the model to clear a five-multiseed comparison at 800 episodes. When inference learning was tested at 140,000 episodes the same seeds made strong gains with F1: 0.4148 -> 0.6989 (+0.2841). However, mean "Deadlock" rose to 0.13 from 0.10 – and promotion criteria insists this does not fall relative to baseline. Mean "Success" also fell a little, by –0.05. Other checks passed. The result arguably shows the pitfalls of agents exercising strong beliefs without updating policy accordingly.
@@ -41,8 +41,8 @@ methods allowed the model to clear a five-multiseed comparison at 800 episodes. 
 
 # Method
 
-**Via prepare.py**
-train.py is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
+**The file train.py**
+is manipulated against a belief state provided by env.py and eval.py. It is vital that env.py and eval.py remain consistent. Motivation-aware analysis in train.py classifies each action by context (risk/ambiguity/urgency) then logs which choices are made in corresponding episodes (high_conflict_bottleneck, late_phase, normal_flow), and each action style deployed (self_priority, cooperative_yield, cooperative_wait), alongside tracking outcome links (collision, deadlock, success, timeout) with partner-type behavior and motivation profile. 
 
 See [Appendix](https://github.com/stephenlangsfordbeale/ToM_AI_Research_Team/wiki#behaviour-tuning-to-clear-5-seed-comparison-gate) for a breakdown of alterations required for a baseline model to pass a 5-seed comparison.
 
